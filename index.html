@@ -16,6 +16,7 @@ h1{font-size:23px;line-height:1.2;margin:0 0 4px;overflow-wrap:anywhere}
 .sub{color:var(--dim);font-size:14px}
 .tag{display:inline-block;margin:12px 6px 0 0;padding:3px 10px;border-radius:8px;font-size:13px;font-weight:600;background:color-mix(in srgb,var(--link) 14%,transparent);color:var(--link)}
 .about{margin:14px 0 16px}
+.more{margin:0;padding-top:14px;border-top:1px solid var(--line)}
 dl{margin:0}
 dl div{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-top:1px solid var(--line)}
 dt{color:var(--dim);flex:0 0 auto;max-width:45%}
@@ -26,9 +27,9 @@ a{color:var(--link);display:inline-block;margin-top:14px;padding:6px 0}
 </head>
 <body><main id="app" aria-live="polite"></main>
 <script>
-const T={ua:{use:"Для чого",arena:"Agent Arena",place:"місце",price:"Ціна за 1 млн токенів",io:"вхід / вихід",or:"за даними OpenRouter",ctx:"Контекст",tok:"токенів",w:"Ваги",open:"відкриті",closed:"закриті",none:"немає даних",src:"Анонс лабораторії",by:"Скор: Arena, CC BY 4.0",front:"Фронтир",miss:"Картки цієї моделі ще немає",err:"Не вдалося завантажити картку",
+const T={ua:{use:"Для чого",arena:"Скор",place:"місце",norank:"не оцінювали",US:"США",GB:"Велика Британія",CN:"Китай",FR:"Франція",price:"Ціна за 1 млн токенів",io:"вхід / вихід",or:"за даними OpenRouter",ctx:"Контекст",tok:"токенів",w:"Ваги",open:"відкриті",closed:"закриті",none:"немає даних",src:"Анонс лабораторії",by:"Дані: Arena, CC BY 4.0",front:"Фронтир",miss:"Картки цієї моделі ще немає",err:"Не вдалося завантажити картку",
 kind:{general:"Універсальна",fast:"Швидка",small:"Мала",coding:"Для коду",voice:"Голос",image:"Зображення",video:"Відео",security:"Кібербезпека",science:"Наука"}},
-en:{use:"Used for",arena:"Agent Arena",place:"place",price:"Price per 1M tokens",io:"input / output",or:"from OpenRouter",ctx:"Context",tok:"tokens",w:"Weights",open:"open",closed:"closed",none:"no data",src:"Lab announcement",by:"Score: Arena, CC BY 4.0",front:"Frontier",miss:"No card for this model yet",err:"Could not load the card",
+en:{use:"Used for",arena:"Score",place:"place",norank:"not rated",US:"USA",GB:"UK",CN:"China",FR:"France",price:"Price per 1M tokens",io:"input / output",or:"from OpenRouter",ctx:"Context",tok:"tokens",w:"Weights",open:"open",closed:"closed",none:"no data",src:"Lab announcement",by:"Data: Arena, CC BY 4.0",front:"Frontier",miss:"No card for this model yet",err:"Could not load the card",
 kind:{general:"General",fast:"Fast",small:"Small",coding:"Coding",voice:"Voice",image:"Images",video:"Video",security:"Cybersecurity",science:"Science"}}};
 const tg=window.Telegram&&Telegram.WebApp,q=new URLSearchParams(location.search);
 const start=(tg&&tg.initDataUnsafe&&tg.initDataUnsafe.start_param)||q.get("tgWebAppStartParam")||q.get("m")||"";
@@ -38,20 +39,22 @@ document.documentElement.lang=lang==="en"?"en":"uk";
 const el=(n,c,x)=>{const e=document.createElement(n);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const money=v=>/^\d+\.\d$/.test(v)?v+"0":v;
 const units=v=>lang==="en"||!v?v:v.replace(/^([\d.,]+)\s*M$/i,"$1 млн").replace(/^([\d.,]+)\s*K$/i,"$1 тис.");
+const flag=c=>String.fromCodePoint(...[...c].map(x=>127397+x.charCodeAt(0)));
 const row=(dl,k,v,note,knote)=>{if(!v)return;const d=el("div"),a=el("dt",0,k),b=el("dd",0,v);if(knote)a.append(el("small",0,knote));if(note)b.append(el("small",0,note));d.append(a,b);dl.append(d)};
 function card(m){
   app.append(el("h1",0,m.name));
   const d=m.date?new Date(m.date+"T12:00:00Z").toLocaleDateString(lang==="en"?"en-GB":"uk-UA",{day:"numeric",month:"long",year:"numeric"}):"";
-  app.append(el("div","sub",[m.lab,d].filter(Boolean).join(" · ")));
+  app.append(el("div","sub",[m.lab,m.country&&flag(m.country)+" "+(t[m.country]||m.country),d].filter(Boolean).join(" · ")));
   if(m.frontier)app.append(el("span","tag",t.front));
   if(t.kind[m.kind])app.append(el("span","tag",t.kind[m.kind]));
   const s=lang==="en"?"en":"ua";
   if(m["about_"+s])app.append(el("p","about",m["about_"+s]));
   const dl=el("dl");
   row(dl,t.use,m["use_"+s]);
-  row(dl,t.arena,m.arena&&m.arena.score.toLocaleString(lang==="en"?"en":"uk"),m.arena&&`${t.place} ${m.arena.rank}, ${m.arena.variant}`);
+  row(dl,t.arena,m.arena?m.arena.score.toLocaleString(lang==="en"?"en":"uk"):t.norank,m.arena&&`${t.place} ${m.arena.rank}, ${m.arena.variant}`,"Agent Arena");
   row(dl,t.price,m.price_in&&m.price_out&&`$${money(m.price_in)} / $${money(m.price_out)}`,m.price_src==="openrouter"&&t.or,t.io);
   row(dl,t.ctx,units(m.context),0,t.tok);row(dl,t.w,t[m.weights]);app.append(dl);
+  if(m["details_"+s])app.append(el("p","more",m["details_"+s]));
   if(/^https:\/\//.test(m.url||"")){const a=el("a",0,t.src+" ↗");a.href=m.url;a.target="_blank";a.rel="noopener noreferrer";
     a.onclick=e=>{if(tg&&tg.initData){e.preventDefault();tg.openLink(m.url)}};app.append(a)}
   if(m.arena)app.append(el("small",0,t.by));
