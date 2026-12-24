@@ -26,9 +26,9 @@ a{color:var(--link);display:inline-block;margin-top:14px;padding:6px 0}
 </head>
 <body><main id="app" aria-live="polite"></main>
 <script>
-const T={ua:{use:"Для чого",arena:"Agent Arena",place:"місце",price:"Ціна за 1 млн токенів",io:"вхід / вихід",or:"за даними OpenRouter",ctx:"Контекст",w:"Ваги",open:"відкриті",closed:"закриті",none:"немає даних",src:"Анонс лабораторії",front:"Фронтир",miss:"Картки цієї моделі ще немає",err:"Не вдалося завантажити картку",
+const T={ua:{use:"Для чого",arena:"Agent Arena",place:"місце",price:"Ціна за 1 млн токенів",io:"вхід / вихід",or:"за даними OpenRouter",ctx:"Контекст",w:"Ваги",open:"відкриті",closed:"закриті",none:"немає даних",src:"Анонс лабораторії",by:"Скор: Arena, CC BY 4.0",front:"Фронтир",miss:"Картки цієї моделі ще немає",err:"Не вдалося завантажити картку",
 kind:{general:"Універсальна",fast:"Швидка",small:"Мала",coding:"Для коду",voice:"Голос",image:"Зображення",video:"Відео",security:"Кібербезпека",science:"Наука"}},
-en:{use:"Used for",arena:"Agent Arena",place:"place",price:"Price per 1M tokens",io:"input / output",or:"from OpenRouter",ctx:"Context",w:"Weights",open:"open",closed:"closed",none:"no data",src:"Lab announcement",front:"Frontier",miss:"No card for this model yet",err:"Could not load the card",
+en:{use:"Used for",arena:"Agent Arena",place:"place",price:"Price per 1M tokens",io:"input / output",or:"from OpenRouter",ctx:"Context",w:"Weights",open:"open",closed:"closed",none:"no data",src:"Lab announcement",by:"Score: Arena, CC BY 4.0",front:"Frontier",miss:"No card for this model yet",err:"Could not load the card",
 kind:{general:"General",fast:"Fast",small:"Small",coding:"Coding",voice:"Voice",image:"Images",video:"Video",security:"Cybersecurity",science:"Science"}}};
 const tg=window.Telegram&&Telegram.WebApp,q=new URLSearchParams(location.search);
 const start=(tg&&tg.initDataUnsafe&&tg.initDataUnsafe.start_param)||q.get("tgWebAppStartParam")||q.get("m")||"";
@@ -52,6 +52,7 @@ function card(m){
   row(dl,t.ctx,m.context);row(dl,t.w,t[m.weights]);app.append(dl);
   if(/^https:\/\//.test(m.url||"")){const a=el("a",0,t.src+" ↗");a.href=m.url;a.target="_blank";a.rel="noopener noreferrer";
     a.onclick=e=>{if(tg&&tg.initData){e.preventDefault();tg.openLink(m.url)}};app.append(a)}
+  if(m.arena)app.append(el("small",0,t.by));
 }
 if(tg)tg.ready();
 fetch("models.json?"+Date.now()).then(r=>r.json()).then(j=>{const m=Object.hasOwn(j.models,key)?j.models[key]:null;m?card(m):app.append(el("p",0,t.miss))}).catch(()=>app.append(el("p",0,t.err)));
