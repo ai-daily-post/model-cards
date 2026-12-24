@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' https://telegram.org; style-src 'unsafe-inline'; connect-src 'self'">
+<title>Model card</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+:root{color-scheme:light dark;--bg:var(--tg-theme-bg-color,Canvas);--fg:var(--tg-theme-text-color,CanvasText);--dim:var(--tg-theme-subtitle-text-color,var(--tg-theme-hint-color,GrayText));--link:var(--tg-theme-link-color,LinkText);--line:color-mix(in srgb,var(--fg) 12%,transparent)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:520px;margin:0 auto;padding:20px 18px calc(24px + env(safe-area-inset-bottom))}
+h1{font-size:23px;line-height:1.2;margin:0 0 4px;overflow-wrap:anywhere}
+.sub{color:var(--dim);font-size:14px}
+.tag{display:inline-block;margin:12px 6px 0 0;padding:3px 10px;border-radius:8px;font-size:13px;font-weight:600;background:color-mix(in srgb,var(--link) 14%,transparent);color:var(--link)}
+.about{margin:14px 0 16px}
+dl{margin:0}
+dl div{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-top:1px solid var(--line)}
+dt{color:var(--dim);flex:0 0 auto;max-width:45%}
+dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+small{display:block;color:var(--dim);font-size:13px}
+a{color:var(--link);display:inline-block;margin-top:14px;padding:6px 0}
+</style>
+</head>
+<body><main id="app" aria-live="polite"></main>
+<script>
+const T={ua:{use:"Для чого",arena:"Agent Arena",place:"місце",price:"Ціна за 1 млн токенів",io:"вхід / вихід",or:"за даними OpenRouter",ctx:"Контекст",w:"Ваги",open:"відкриті",closed:"закриті",none:"немає даних",src:"Анонс лабораторії",front:"Фронтир",miss:"Картки цієї моделі ще немає",err:"Не вдалося завантажити картку",
+kind:{general:"Універсальна",fast:"Швидка",small:"Мала",coding:"Для коду",voice:"Голос",image:"Зображення",video:"Відео",security:"Кібербезпека",science:"Наука"}},
+en:{use:"Used for",arena:"Agent Arena",place:"place",price:"Price per 1M tokens",io:"input / output",or:"from OpenRouter",ctx:"Context",w:"Weights",open:"open",closed:"closed",none:"no data",src:"Lab announcement",front:"Frontier",miss:"No card for this model yet",err:"Could not load the card",
+kind:{general:"General",fast:"Fast",small:"Small",coding:"Coding",voice:"Voice",image:"Images",video:"Video",security:"Cybersecurity",science:"Science"}}};
+const tg=window.Telegram&&Telegram.WebApp,q=new URLSearchParams(location.search);
+const start=(tg&&tg.initDataUnsafe&&tg.initDataUnsafe.start_param)||q.get("tgWebAppStartParam")||q.get("m")||"";
+const [key,lang]=start.split("__"),t=T[lang]||T.ua,app=document.getElementById("app");
+document.documentElement.lang=lang==="en"?"en":"uk";
+// Только textContent: даже если в данные попадёт разметка, она останется текстом.
+const el=(n,c,x)=>{const e=document.createElement(n);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const row=(dl,k,v,note,knote)=>{const d=el("div"),a=el("dt",0,k),b=el("dd",0,v||t.none);if(knote)a.append(el("small",0,knote));if(note)b.append(el("small",0,note));d.append(a,b);dl.append(d)};
+function card(m){
+  app.append(el("h1",0,m.name));
+  const d=m.date?new Date(m.date+"T12:00:00Z").toLocaleDateString(lang==="en"?"en-GB":"uk-UA",{day:"numeric",month:"long",year:"numeric"}):"";
+  app.append(el("div","sub",[m.lab,d].filter(Boolean).join(" · ")));
+  if(m.frontier)app.append(el("span","tag",t.front));
+  if(t.kind[m.kind])app.append(el("span","tag",t.kind[m.kind]));
+  const s=lang==="en"?"en":"ua";
+  if(m["about_"+s])app.append(el("p","about",m["about_"+s]));
+  const dl=el("dl");
+  row(dl,t.use,m["use_"+s]);
+  row(dl,t.arena,m.arena&&m.arena.score.toLocaleString(lang==="en"?"en":"uk"),m.arena&&`${t.place} ${m.arena.rank}, ${m.arena.variant}`);
+  row(dl,t.price,m.price_in&&m.price_out&&`$${m.price_in} / $${m.price_out}`,m.price_src==="openrouter"&&t.or,t.io);
+  row(dl,t.ctx,m.context);row(dl,t.w,t[m.weights]);app.append(dl);
+  if(/^https:\/\//.test(m.url||"")){const a=el("a",0,t.src+" ↗");a.href=m.url;a.target="_blank";a.rel="noopener noreferrer";
+    a.onclick=e=>{if(tg&&tg.initData){e.preventDefault();tg.openLink(m.url)}};app.append(a)}
+}
+if(tg)tg.ready();
+fetch("models.json?"+Date.now()).then(r=>r.json()).then(j=>{const m=Object.hasOwn(j.models,key)?j.models[key]:null;m?card(m):app.append(el("p",0,t.miss))}).catch(()=>app.append(el("p",0,t.err)));
+</script></body></html>
