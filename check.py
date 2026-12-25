@@ -37,5 +37,22 @@ for key, c in cards.items():
     if re.search("[ыэъё]", " ".join(c.get(f, "") for f in ("about_ua", "use_ua", "details_ua")), re.I): e.append("русские буквы")
     if nums(c.get("details_en", "")) != nums(c.get("details_ua", "")): e.append("числа в details_en и details_ua разные")
     if e: bad.append(f"{key}: {'; '.join(e)}")
-print("\n".join(bad) or f"OK, карточек: {len(cards)}")
+labs = json.load(open("labs.json", encoding="utf-8"))
+LAB = {"name": 40, "country": 2, "city_en": 40, "city_ua": 40, "since": 4, "weights": 8, "url": 200, "about_en": 160, "about_ua": 160, "people_en": 100,
+       "people_ua": 100, "money_en": 140, "money_ua": 140, "staff_en": 40, "staff_ua": 40}
+whole = lambda t: nums(re.sub(r"(?<=\d)[ ,](?=\d{3})", "", t))
+for key, c in labs.items():
+    e = []
+    if set(c) - {*LAB, "rev", "aliases"}: e.append("лишние поля")
+    if type(c.get("rev")) is not int: e.append("rev не целое число")
+    e += [f"{f}: не строка или длиннее {n}" for f, n in LAB.items() if not isinstance(c.get(f, ""), str) or len(c.get(f, "")) > n]
+    e += [f"пусто: {f}" for f in ("name", "country", "since", "url", "about_en", "about_ua", "people_en", "people_ua", "money_en", "money_ua") if not c.get(f)]
+    if not c.get("aliases") or not all(isinstance(a, str) and 3 <= len(a) <= 40 for a in c["aliases"]): e.append("aliases")
+    if c.get("country") not in ("US", "GB", "CN", "FR", "KR"): e.append("новая страна: у бота нет её названия")
+    if c.get("weights") not in ("open", "closed", "mostly", "mixed"): e.append("weights")
+    if not re.fullmatch(r'https://[^\s"<>]+', c.get("url", "")): e.append("url")
+    if re.search("[ыэъё]", " ".join(v for f, v in c.items() if f.endswith("_ua")), re.I): e.append("русские буквы")
+    e += [f"числа в {f}_en и {f}_ua разные" for f in ("about", "money", "staff") if whole(c.get(f + "_en", "")) != whole(c.get(f + "_ua", ""))]
+    if e: bad.append(f"labs {key}: {'; '.join(e)}")
+print("\n".join(bad) or f"OK, карточек: {len(cards)}, компаний: {len(labs)}")
 sys.exit(bool(bad))

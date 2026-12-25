@@ -1,0 +1,408 @@
+{
+ "anthropic": {
+  "name": "Anthropic",
+  "aliases": [
+   "Anthropic"
+  ],
+  "country": "US",
+  "city_en": "San Francisco",
+  "city_ua": "Сан-Франциско",
+  "since": "2021",
+  "weights": "closed",
+  "url": "https://www.anthropic.com",
+  "about_en": "Makes Claude. Founded by people who left OpenAI to work more on AI safety.",
+  "about_ua": "Робить Claude. Компанію заснували вихідці з OpenAI, які хотіли більше займатися безпекою ШІ.",
+  "people_en": "Dario Amodei",
+  "people_ua": "Даріо Амодей",
+  "money_en": "on Nasdaq since November 2026, worth about $2.1T (18 December)",
+  "money_ua": "на біржі Nasdaq з листопада 2026, коштує близько $2.1 трлн (18 грудня)",
+  "staff_en": "about 5,300",
+  "staff_ua": "близько 5 300",
+  "rev": 1
+ },
+ "openai": {
+  "name": "OpenAI",
+  "aliases": [
+   "OpenAI"
+  ],
+  "country": "US",
+  "city_en": "San Francisco",
+  "city_ua": "Сан-Франциско",
+  "since": "2015",
+  "weights": "mostly",
+  "url": "https://openai.com",
+  "about_en": "Makes ChatGPT and the GPT models. Started as a nonprofit lab.",
+  "about_ua": "Робить ChatGPT і моделі GPT. Починала як неприбуткова лабораторія.",
+  "people_en": "Sam Altman",
+  "people_ua": "Сем Альтман",
+  "money_en": "private, valued at $1.25T in a round that began in November 2026",
+  "money_ua": "приватна, оцінка $1.25 трлн у раунді, що почався в листопаді 2026",
+  "staff_en": "about 4,500",
+  "staff_ua": "близько 4 500",
+  "rev": 1
+ },
+ "google-deepmind": {
+  "name": "Google DeepMind",
+  "aliases": [
+   "Google DeepMind",
+   "Google Research",
+   "DeepMind",
+   "Google"
+  ],
+  "country": "GB",
+  "city_en": "London",
+  "city_ua": "Лондон",
+  "since": "2010",
+  "weights": "mostly",
+  "url": "https://deepmind.google",
+  "about_en": "Google's AI lab. Makes Gemini and AlphaFold. Google bought DeepMind in 2014.",
+  "about_ua": "ШІ-лабораторія Google. Робить Gemini та AlphaFold. Google купила DeepMind у 2014 році.",
+  "people_en": "Demis Hassabis",
+  "people_ua": "Деміс Гассабіс",
+  "money_en": "part of Google; its parent Alphabet is on Nasdaq",
+  "money_ua": "частина Google, материнська Alphabet торгується на Nasdaq",
+  "rev": 1
+ },
+ "meta": {
+  "name": "Meta",
+  "aliases": [
+   "Meta"
+  ],
+  "country": "US",
+  "city_en": "Menlo Park",
+  "city_ua": "Менло-Парк",
+  "since": "2004",
+  "weights": "mixed",
+  "url": "https://research.meta.ai",
+  "about_en": "Owns Facebook, Instagram and WhatsApp. Its AI lab makes the Muse models, the successors to Llama.",
+  "about_ua": "Власниця Facebook, Instagram і WhatsApp. Її ШІ-лабораторія робить моделі Muse, наступниці Llama.",
+  "people_en": "Mark Zuckerberg; Alexandr Wang runs AI",
+  "people_ua": "Марк Цукерберг, за ШІ відповідає Александр Ван",
+  "money_en": "on Nasdaq",
+  "money_ua": "на біржі Nasdaq",
+  "rev": 1
+ },
+ "mistral": {
+  "name": "Mistral",
+  "aliases": [
+   "Mistral AI",
+   "Mistral"
+  ],
+  "country": "FR",
+  "city_en": "Paris",
+  "city_ua": "Париж",
+  "since": "2023",
+  "weights": "open",
+  "url": "https://mistral.ai",
+  "about_en": "Europe's best-known AI lab. Publishes most of its models openly and has its own chatbot, Vibe.",
+  "about_ua": "Найвідоміша європейська ШІ-лабораторія. Більшість моделей викладає відкрито, має власного чат-бота Vibe.",
+  "people_en": "Arthur Mensch",
+  "people_ua": "Артур Менш",
+  "money_en": "private, valued at over €21B (September 2026)",
+  "money_ua": "приватна, оцінка понад €21 млрд (вересень 2026)",
+  "staff_en": "over 1,000",
+  "staff_ua": "понад 1 000",
+  "rev": 1
+ },
+ "z-ai": {
+  "name": "Z.ai",
+  "aliases": [
+   "Z.ai",
+   "Zhipu AI",
+   "Zhipu"
+  ],
+  "country": "CN",
+  "city_en": "Beijing",
+  "city_ua": "Пекін",
+  "since": "2019",
+  "weights": "open",
+  "url": "https://z.ai",
+  "about_en": "Makes the GLM models. Grew out of Tsinghua University; until 2025 it was known abroad as Zhipu AI.",
+  "about_ua": "Робить моделі GLM. Виросла з Університету Цінхуа, до 2025 року за межами Китаю звалася Zhipu AI.",
+  "people_en": "Zhang Peng",
+  "people_ua": "Чжан Пен",
+  "money_en": "on the Hong Kong exchange since January 2026",
+  "money_ua": "на біржі Гонконгу із січня 2026",
+  "rev": 1
+ },
+ "moonshot": {
+  "name": "Moonshot AI",
+  "aliases": [
+   "Moonshot AI",
+   "Moonshot"
+  ],
+  "country": "CN",
+  "city_en": "Beijing",
+  "city_ua": "Пекін",
+  "since": "2023",
+  "weights": "open",
+  "url": "https://www.kimi.com",
+  "about_en": "Makes Kimi, a chatbot and a family of very large open models.",
+  "about_ua": "Робить Kimi: чат-бота й родину дуже великих відкритих моделей.",
+  "people_en": "Yang Zhilin",
+  "people_ua": "Ян Чжилінь",
+  "money_en": "private, valued at about $50B (Bloomberg, October 2026)",
+  "money_ua": "приватна, оцінка близько $50 млрд (Bloomberg, жовтень 2026)",
+  "staff_en": "about 300",
+  "staff_ua": "близько 300",
+  "rev": 1
+ },
+ "deepseek": {
+  "name": "DeepSeek",
+  "aliases": [
+   "DeepSeek"
+  ],
+  "country": "CN",
+  "city_en": "Hangzhou",
+  "city_ua": "Ханчжоу",
+  "since": "2023",
+  "weights": "open",
+  "url": "https://www.deepseek.com",
+  "about_en": "Known for strong open models at very low prices. Grew out of the hedge fund High-Flyer.",
+  "about_ua": "Відома сильними відкритими моделями за дуже низькою ціною. Виросла з хедж-фонду High-Flyer.",
+  "people_en": "Liang Wenfeng",
+  "people_ua": "Лян Веньфен",
+  "money_en": "private, valued at $90B (Crunchbase, October 2026)",
+  "money_ua": "приватна, оцінка $90 млрд (Crunchbase, жовтень 2026)",
+  "staff_en": "about 400",
+  "staff_ua": "близько 400",
+  "rev": 1
+ },
+ "minimax": {
+  "name": "MiniMax",
+  "aliases": [
+   "MiniMax"
+  ],
+  "country": "CN",
+  "city_en": "Shanghai",
+  "city_ua": "Шанхай",
+  "since": "2021",
+  "weights": "open",
+  "url": "https://www.minimax.io",
+  "about_en": "Makes models for text, video, speech and music, including the Hailuo video generator.",
+  "about_ua": "Робить моделі для тексту, відео, мовлення й музики, зокрема відеогенератор Hailuo.",
+  "people_en": "Yan Junjie",
+  "people_ua": "Янь Цзюньцзе",
+  "money_en": "on the Hong Kong exchange since January 2026",
+  "money_ua": "на біржі Гонконгу із січня 2026",
+  "rev": 1
+ },
+ "alibaba": {
+  "name": "Alibaba (Qwen)",
+  "aliases": [
+   "Alibaba",
+   "Qwen"
+  ],
+  "country": "CN",
+  "city_en": "Hangzhou",
+  "city_ua": "Ханчжоу",
+  "since": "1999",
+  "weights": "mixed",
+  "url": "https://qwen.ai",
+  "about_en": "Online trade and cloud giant. Its Qwen team makes one of the biggest families of open models.",
+  "about_ua": "Гігант онлайн-торгівлі та хмар. Її команда Qwen робить одну з найбільших родин відкритих моделей.",
+  "people_en": "Eddie Wu; Liu Dayiheng runs Qwen",
+  "people_ua": "Едді Ву, командою Qwen керує Лю Даїхен",
+  "money_en": "on the New York and Hong Kong exchanges",
+  "money_ua": "на біржах Нью-Йорка й Гонконгу",
+  "rev": 1
+ },
+ "tencent": {
+  "name": "Tencent",
+  "aliases": [
+   "Tencent"
+  ],
+  "country": "CN",
+  "city_en": "Shenzhen",
+  "city_ua": "Шеньчжень",
+  "since": "1998",
+  "weights": "open",
+  "url": "https://hy.tencent.com",
+  "about_en": "Owner of WeChat and one of the largest game companies. Its Hy models used to be called Hunyuan.",
+  "about_ua": "Власниця WeChat і одна з найбільших ігрових компаній. Її моделі Hy раніше звалися Hunyuan.",
+  "people_en": "Ma Huateng",
+  "people_ua": "Ма Хуатен",
+  "money_en": "on the Hong Kong exchange",
+  "money_ua": "на біржі Гонконгу",
+  "rev": 1
+ },
+ "xiaomi": {
+  "name": "Xiaomi",
+  "aliases": [
+   "Xiaomi"
+  ],
+  "country": "CN",
+  "city_en": "Beijing",
+  "city_ua": "Пекін",
+  "since": "2010",
+  "weights": "open",
+  "url": "https://mimo.xiaomi.com",
+  "about_en": "Makes phones, home electronics and electric cars. Its open models are called MiMo.",
+  "about_ua": "Робить телефони, домашню техніку й електромобілі. Її відкриті моделі звуться MiMo.",
+  "people_en": "Lei Jun",
+  "people_ua": "Лей Цзюнь",
+  "money_en": "on the Hong Kong exchange",
+  "money_ua": "на біржі Гонконгу",
+  "rev": 1
+ },
+ "thinking-machines": {
+  "name": "Thinking Machines",
+  "aliases": [
+   "Thinking Machines Lab",
+   "Thinking Machines"
+  ],
+  "country": "US",
+  "city_en": "San Francisco",
+  "city_ua": "Сан-Франциско",
+  "since": "2025",
+  "weights": "open",
+  "url": "https://thinkingmachines.ai",
+  "about_en": "Lab of Mira Murati, OpenAI's former technology chief. Makes the open Inkling models and Tinker, a tool for tuning them.",
+  "about_ua": "Лабораторія Міри Мураті, колишньої технічної директорки OpenAI. Робить відкриті моделі Inkling і Tinker, інструмент для їх донавчання.",
+  "people_en": "Mira Murati",
+  "people_ua": "Міра Мураті",
+  "money_en": "private; press reports a round at about $40B (November 2026)",
+  "money_ua": "приватна, преса пише про раунд з оцінкою близько $40 млрд (листопад 2026)",
+  "rev": 1
+ },
+ "spacexsi": {
+  "name": "SpaceXSI",
+  "aliases": [
+   "SpaceXSI",
+   "SpaceXAI",
+   "xAI"
+  ],
+  "country": "US",
+  "since": "2023",
+  "weights": "mostly",
+  "url": "https://spacexsi.com",
+  "about_en": "Makes Grok. It used to be xAI; in 2026 it became part of SpaceX, together with the X network.",
+  "about_ua": "Робить Grok. Раніше це була xAI, у 2026 році вона стала частиною SpaceX разом із соцмережею X.",
+  "people_en": "Elon Musk",
+  "people_ua": "Ілон Маск",
+  "money_en": "part of SpaceX, which has been on Nasdaq since June 2026",
+  "money_ua": "частина SpaceX, яка на біржі Nasdaq з червня 2026",
+  "rev": 1
+ },
+ "amazon": {
+  "name": "Amazon",
+  "aliases": [
+   "Amazon",
+   "AWS"
+  ],
+  "country": "US",
+  "city_en": "Seattle",
+  "city_ua": "Сіетл",
+  "since": "1994",
+  "weights": "mixed",
+  "url": "https://aws.amazon.com",
+  "about_en": "Online store and the AWS cloud. In December 2026 it released Ergo, its first own open-weight model.",
+  "about_ua": "Інтернет-магазин і хмара AWS. У грудні 2026 випустила Ergo, свою першу модель з відкритими вагами.",
+  "people_en": "Andy Jassy",
+  "people_ua": "Енді Джессі",
+  "money_en": "on Nasdaq",
+  "money_ua": "на біржі Nasdaq",
+  "rev": 1
+ },
+ "stepfun": {
+  "name": "StepFun",
+  "aliases": [
+   "StepFun"
+  ],
+  "country": "CN",
+  "city_en": "Shanghai",
+  "city_ua": "Шанхай",
+  "since": "2023",
+  "weights": "open",
+  "url": "https://www.stepfun.com",
+  "about_en": "Makes the Step models, which also run in phones and cars. Founded by a former Microsoft vice president.",
+  "about_ua": "Робить моделі Step, які працюють і в телефонах та авто. Заснував колишній віцепрезидент Microsoft.",
+  "people_en": "Jiang Daxin",
+  "people_ua": "Цзян Дасінь",
+  "money_en": "private; it stopped its Hong Kong listing plan (December 2026)",
+  "money_ua": "приватна, план виходу на біржу Гонконгу зупинила (грудень 2026)",
+  "rev": 1
+ },
+ "reflection": {
+  "name": "Reflection AI",
+  "aliases": [
+   "Reflection AI"
+  ],
+  "country": "US",
+  "city_en": "New York",
+  "city_ua": "Нью-Йорк",
+  "since": "2024",
+  "weights": "open",
+  "url": "https://reflection.ai",
+  "about_en": "Wants to be the main US lab for open models. Founded by former Google DeepMind researchers.",
+  "about_ua": "Хоче стати головною лабораторією відкритих моделей у США. Заснували колишні дослідники Google DeepMind.",
+  "people_en": "Misha Laskin",
+  "people_ua": "Міша Ласкін",
+  "money_en": "private, valued at $25B (April 2026)",
+  "money_ua": "приватна, оцінка $25 млрд (квітень 2026)",
+  "staff_en": "about 320",
+  "staff_ua": "близько 320",
+  "rev": 1
+ },
+ "iflytek": {
+  "name": "iFlytek",
+  "aliases": [
+   "iFlytek",
+   "iFLYTEK"
+  ],
+  "country": "CN",
+  "city_en": "Hefei",
+  "city_ua": "Хефей",
+  "since": "1999",
+  "weights": "mixed",
+  "url": "https://www.iflytek.com/en/",
+  "about_en": "Began with speech recognition. Says it trains its Spark models only on Chinese chips.",
+  "about_ua": "Починала з розпізнавання мовлення. Каже, що навчає свої моделі Spark лише на китайських чипах.",
+  "people_en": "Liu Qingfeng",
+  "people_ua": "Лю Цінфен",
+  "money_en": "on the Shenzhen exchange since 2008",
+  "money_ua": "на біржі Шеньчженя з 2008 року",
+  "staff_en": "about 15,500",
+  "staff_ua": "близько 15 500",
+  "rev": 1
+ },
+ "nvidia": {
+  "name": "NVIDIA",
+  "aliases": [
+   "NVIDIA",
+   "Nvidia"
+  ],
+  "country": "US",
+  "city_en": "Santa Clara",
+  "city_ua": "Санта-Клара",
+  "since": "1993",
+  "weights": "open",
+  "url": "https://www.nvidia.com",
+  "about_en": "Makes the chips most AI models are trained on. Also publishes its own open Nemotron models.",
+  "about_ua": "Робить чипи, на яких навчають більшість ШІ-моделей. Також викладає власні відкриті моделі Nemotron.",
+  "people_en": "Jensen Huang",
+  "people_ua": "Дженсен Хуанг",
+  "money_en": "on Nasdaq",
+  "money_ua": "на біржі Nasdaq",
+  "rev": 1
+ },
+ "upstage": {
+  "name": "Upstage",
+  "aliases": [
+   "Upstage"
+  ],
+  "country": "KR",
+  "city_en": "Seoul",
+  "city_ua": "Сеул",
+  "since": "2020",
+  "weights": "mixed",
+  "url": "https://www.upstage.ai",
+  "about_en": "Korea's first generative AI startup worth over 1 trillion won. Makes the Solar models for business.",
+  "about_ua": "Перший корейський стартап із генеративного ШІ, дорожчий за 1 трлн вон. Робить моделі Solar для бізнесу.",
+  "people_en": "Sung Kim",
+  "people_ua": "Кім Сон Хун",
+  "money_en": "private, valued at over 1 trillion won (April 2026)",
+  "money_ua": "приватна, оцінка понад 1 трлн вон (квітень 2026)",
+  "rev": 1
+ }
+}
