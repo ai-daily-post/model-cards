@@ -1043,9 +1043,12 @@
   "details_en": "17B parameters work on each token. The weights came a week after launch under Apache 2.0. Running it takes at least 500 GB of GPU memory.",
   "details_ua": "На токені працюють 17 млрд параметрів. Ваги виклали за тиждень після старту за ліцензією Apache 2.0. Для запуску треба щонайменше 500 ГБ відеопам'яті.",
   "weights": "open",
-  "rev": 3,
+  "rev": 4,
   "date": "2026-11-05",
-  "context": "256K"
+  "context": "256K",
+  "price_in": "0.30",
+  "price_out": "1.00",
+  "price_src": "official"
  },
  "inkling-2-mini": {
   "name": "Inkling 2 Mini",
@@ -1092,7 +1095,9 @@
   "details_en": "12B parameters work on each token. It was shown together with Inkling, and on some tasks matches it with lower latency.",
   "details_ua": "На токені працюють 12 млрд параметрів. Її показали разом з Inkling, і в частині задач вона не поступається їй, а відповідає швидше.",
   "weights": "open",
-  "rev": 3
+  "rev": 4,
+  "date": "2026-07-30",
+  "context": "1M"
  },
  "glm-5-3": {
   "name": "GLM-5.3",
@@ -1194,21 +1199,20 @@
   "name": "Qwen3.8-Max",
   "lab": "Alibaba (Qwen)",
   "kind": "general",
-  "url": "https://openrouter.ai/qwen/qwen3.8-max-0902",
+  "url": "https://www.alibabagroup.com/document-2021044032125272064",
   "about_en": "Qwen's previous flagship, with 2.4T parameters.",
   "about_ua": "Попередній флагман Qwen на 2.4 трлн параметрів.",
   "use_en": "Coding, research, long agent tasks",
   "use_ua": "Код, дослідження, довгі агентні задачі",
-  "details_en": "Takes text, images and video. In September Qwen released an updated version. Qwen4-Max has since taken its place at the top of the line.",
-  "details_ua": "Приймає текст, зображення й відео. У вересні Qwen випустила оновлену версію. Відтоді місце старшої моделі зайняла Qwen4-Max.",
-  "weights": "",
-  "rev": 3,
+  "details_en": "Takes text, images and video, but the weights opened in August are text only. An updated version came in September. Qwen4-Max is now the senior model.",
+  "details_ua": "Приймає текст, зображення й відео, але відкриті в серпні ваги лише текстові. У вересні вийшла оновлена версія. Тепер старша модель Qwen4-Max.",
+  "weights": "open",
+  "rev": 4,
   "date": "2026-08-03",
   "context": "1M",
   "price_in": "2",
   "price_out": "6",
-  "price_src": "openrouter",
-  "ref": "other"
+  "price_src": "openrouter"
  },
  "qwen3-8-flash-next": {
   "name": "Qwen3.8-Flash-Next",
