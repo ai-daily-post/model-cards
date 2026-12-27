@@ -1062,9 +1062,12 @@
   "details_en": "Runs on a Mac with 32 GB of memory. The middle layers run three times, so it computes more than its size suggests. The license is Apache 2.0.",
   "details_ua": "Працює на Mac із 32 ГБ пам'яті. Середні шари проходить тричі, тож обчислює більше, ніж можна чекати від розміру. Ліцензія Apache 2.0.",
   "weights": "open",
-  "rev": 3,
+  "rev": 4,
   "date": "2026-11-20",
-  "context": "1M"
+  "context": "1M",
+  "price_in": "0.15",
+  "price_out": "0.50",
+  "price_src": "official"
  },
  "inkling": {
   "name": "Inkling",
@@ -1095,9 +1098,12 @@
   "details_en": "12B parameters work on each token. It was shown together with Inkling, and on some tasks matches it with lower latency.",
   "details_ua": "На токені працюють 12 млрд параметрів. Її показали разом з Inkling, і в частині задач вона не поступається їй, а відповідає швидше.",
   "weights": "open",
-  "rev": 4,
+  "rev": 5,
   "date": "2026-07-30",
-  "context": "1M"
+  "context": "1M",
+  "price_in": "0.30",
+  "price_out": "1.20",
+  "price_src": "official"
  },
  "glm-5-3": {
   "name": "GLM-5.3",
@@ -1449,9 +1455,44 @@
   "details_en": "Available only through the API. Can write up to 128K tokens in one answer.",
   "details_ua": "Доступна лише через API. Може видати до 128 тис. токенів за одну відповідь.",
   "weights": "closed",
-  "rev": 3,
+  "rev": 4,
   "date": "2026-08-06",
   "context": "512K",
+  "ref": "other",
+  "price_in": "0.15",
+  "price_out": "0.60",
+  "price_src": "openrouter"
+ },
+ "muse-spark-1-1": {
+  "name": "Muse Spark 1.1",
+  "lab": "Meta",
+  "kind": "general",
+  "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+  "about_en": "An older version of Muse Spark, the first one Meta offered to developers through its own API.",
+  "about_ua": "Старіша версія Muse Spark, перша, яку Meta відкрила розробникам через власний API.",
+  "use_en": "Agents, computer use, coding",
+  "use_ua": "Агенти, керування комп'ютером, код",
+  "details_en": "Meta calls it a multimodal model built for agent tasks. Versions 1.2 and 1.3 have come out since.",
+  "details_ua": "Meta описує її як мультимодальну модель для агентних задач. Відтоді вийшли версії 1.2 і 1.3.",
+  "rev": 1,
+  "date": "2026-07-09",
+  "context": "1M"
+ },
+ "muse-wonder-full": {
+  "name": "Muse Wonder Full",
+  "lab": "Meta",
+  "kind": "general",
+  "url": "https://www.neoteo.com/en/meta-announced-muse-wonder-and-muse-wonder-full-with-different-access-routes",
+  "about_en": "A separate version of Muse Wonder that Meta offers only in Muse Code.",
+  "about_ua": "Окрема версія Muse Wonder, яку Meta дає лише в Muse Code.",
+  "use_en": "Coding inside Muse Code",
+  "use_ua": "Програмування в Muse Code",
+  "details_en": "Not sold through the API, so it has no token price. It comes with two Muse Code plans, Power Usage and Maximum Usage.",
+  "details_ua": "Через API не продається, тож ціни за токени немає. Входить у два тарифи Muse Code: Power Usage і Maximum Usage.",
+  "weights": "closed",
+  "rev": 1,
+  "date": "2026-10-12",
+  "context": "1M",
   "ref": "other"
  }
 }
