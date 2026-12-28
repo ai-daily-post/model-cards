@@ -14,11 +14,11 @@
   "about_ua": "Робить Claude. Компанію заснували вихідці з OpenAI, які хотіли більше займатися безпекою ШІ.",
   "people_en": "Dario Amodei",
   "people_ua": "Даріо Амодей",
-  "money_en": "on Nasdaq since November 2026, worth about $2.1T (18 December)",
-  "money_ua": "на біржі Nasdaq з листопада 2026, коштує близько $2.1 трлн (18 грудня)",
+  "money_en": "on Nasdaq since November 2026, worth about $2.15T (24 December)",
+  "money_ua": "на біржі Nasdaq з листопада 2026, коштує близько $2.15 трлн (24 грудня)",
   "staff_en": "about 5,300",
   "staff_ua": "близько 5 300",
-  "rev": 1
+  "rev": 2
  },
  "openai": {
   "name": "OpenAI",
@@ -401,8 +401,8 @@
   "about_ua": "Перший корейський стартап із генеративного ШІ, дорожчий за 1 трлн вон. Робить моделі Solar для бізнесу.",
   "people_en": "Sung Kim",
   "people_ua": "Кім Сон Хун",
-  "money_en": "private, valued at over 1 trillion won (April 2026)",
-  "money_ua": "приватна, оцінка понад 1 трлн вон (квітень 2026)",
-  "rev": 1
+  "money_en": "private, valued at about 1.6 trillion won (press, May 2026)",
+  "money_ua": "приватна, оцінка близько 1.6 трлн вон (преса, травень 2026)",
+  "rev": 2
  }
 }
