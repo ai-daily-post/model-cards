@@ -899,7 +899,7 @@
   "name": "Muse Wonder",
   "lab": "Meta",
   "kind": "general",
-  "url": "https://openrouter.ai/meta/muse-wonder",
+  "url": "https://research.meta.ai/blog/muse-wonder",
   "about_en": "Meta's strongest reasoning model.",
   "about_ua": "Найсильніша модель Meta для міркувань.",
   "use_en": "Complex engineering and long agent work",
@@ -907,39 +907,37 @@
   "details_en": "Multimodal and stands above Muse Spark and Muse Ember in Meta's lineup.",
   "details_ua": "Мультимодальна, у лінійці Meta стоїть над Muse Spark і Muse Ember.",
   "weights": "closed",
-  "rev": 3,
+  "rev": 4,
   "date": "2026-10-12",
   "context": "1M",
   "price_in": "4",
   "price_out": "20",
-  "price_src": "openrouter",
-  "ref": "other"
+  "price_src": "openrouter"
  },
  "muse-spark-1-3": {
   "name": "Muse Spark 1.3",
   "lab": "Meta",
   "kind": "general",
-  "url": "https://openrouter.ai/meta/muse-spark-1.3",
+  "url": "https://research.meta.ai/blog/introducing-muse-spark-1-3",
   "about_en": "Meta's mid-size reasoning model.",
   "about_ua": "Середня модель Meta для міркувань.",
   "use_en": "Agents, coding, everyday reasoning",
   "use_ua": "Агенти, код, щоденні міркування",
-  "details_en": "Came out less than a month after version 1.2 at the same price. Muse Wonder is stronger but costs over three times more.",
-  "details_ua": "Вийшла менш ніж за місяць після версії 1.2 за ту саму ціну. Muse Wonder сильніша, але дорожча більш ніж утричі.",
+  "details_en": "Costs the same as version 1.2. Its own weights are closed, but on October 15 Meta opened Muse Spark Open, a version with 816B parameters on the same base model.",
+  "details_ua": "Коштує стільки ж, як версія 1.2. Її ваги закриті, але 15 жовтня Meta відкрила Muse Spark Open: версію з 816 млрд параметрів на тій самій базовій моделі.",
   "weights": "closed",
-  "rev": 3,
+  "rev": 4,
   "date": "2026-09-02",
   "context": "1M",
   "price_in": "1.25",
   "price_out": "4.25",
-  "price_src": "openrouter",
-  "ref": "other"
+  "price_src": "openrouter"
  },
  "muse-spark-1-2": {
   "name": "Muse Spark 1.2",
   "lab": "Meta",
   "kind": "general",
-  "url": "https://openrouter.ai/meta/muse-spark-1.2",
+  "url": "https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2",
   "about_en": "The previous version of Muse Spark, replaced within a month.",
   "about_ua": "Попередня версія Muse Spark, її замінили менш ніж за місяць.",
   "use_en": "Complex agent tasks",
@@ -947,13 +945,12 @@
   "details_en": "Version 1.3 costs the same, so it is the better choice.",
   "details_ua": "Версія 1.3 коштує стільки ж, тож краще брати її.",
   "weights": "closed",
-  "rev": 3,
+  "rev": 4,
   "date": "2026-08-05",
   "context": "1M",
   "price_in": "1.25",
   "price_out": "4.25",
-  "price_src": "openrouter",
-  "ref": "other"
+  "price_src": "openrouter"
  },
  "muse-ember-1-0": {
   "name": "Muse Ember 1.0",
@@ -1231,8 +1228,9 @@
   "details_en": "125B parameters, of which only 6B work on each token. Context can be extended to 1M tokens. The hosted Qwen3.8 Flash is built on it.",
   "details_ua": "125 млрд параметрів, з яких на токені працюють лише 6 млрд. Контекст можна розширити до 1 млн токенів. На ній побудована хмарна Qwen3.8 Flash.",
   "weights": "open",
-  "rev": 3,
-  "context": "262K"
+  "rev": 4,
+  "context": "262K",
+  "date": "2026-08-26"
  },
  "qwen3-8-27b": {
   "name": "Qwen3.8-27B",
@@ -1481,7 +1479,7 @@
   "name": "Muse Wonder Full",
   "lab": "Meta",
   "kind": "general",
-  "url": "https://www.neoteo.com/en/meta-announced-muse-wonder-and-muse-wonder-full-with-different-access-routes",
+  "url": "https://research.meta.ai/blog/muse-wonder",
   "about_en": "A separate version of Muse Wonder that Meta offers only in Muse Code.",
   "about_ua": "Окрема версія Muse Wonder, яку Meta дає лише в Muse Code.",
   "use_en": "Coding inside Muse Code",
@@ -1489,9 +1487,8 @@
   "details_en": "Not sold through the API, so it has no token price. It comes with two Muse Code plans, Power Usage and Maximum Usage.",
   "details_ua": "Через API не продається, тож ціни за токени немає. Входить у два тарифи Muse Code: Power Usage і Maximum Usage.",
   "weights": "closed",
-  "rev": 1,
+  "rev": 2,
   "date": "2026-10-12",
-  "context": "1M",
-  "ref": "other"
+  "context": "1M"
  }
 }
