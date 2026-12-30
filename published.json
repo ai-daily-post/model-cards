@@ -467,11 +467,15 @@
   "qwen-audio-4-asr": {
    "about_en": "An audio language model for speech recognition and telling speakers apart.",
    "about_ua": "Мовна аудіомодель для розпізнавання мовлення та розділення мовців.",
+   "arena": null,
+   "country": "CN",
    "date": "2026-12-30",
    "details_en": "It keeps speaker labels consistent across turns and handles overlapping speech. Users can set custom hotwords and pass previous transcripts as context.",
    "details_ua": "Зберігає сталі позначки мовців між репліками й розпізнає одночасне мовлення. Можна задати власні ключові слова та додати попередні транскрипти як контекст.",
+   "frontier": false,
    "kind": "voice",
    "lab": "Qwen",
+   "lab_key": "alibaba",
    "name": "Qwen-Audio-4-ASR",
    "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-30-qwen-audio-4-asr",
    "use_en": "Transcribing recordings with speaker labels and timestamps",
@@ -480,11 +484,15 @@
   "qwen-audio-4-asr-streaming": {
    "about_en": "A streaming speech recognition model that returns incremental text as audio arrives.",
    "about_ua": "Потокова модель розпізнавання мовлення, що поступово видає текст, поки надходить аудіо.",
+   "arena": null,
+   "country": "CN",
    "date": "2026-12-30",
    "details_en": "It can now identify speakers on demand. It also recognizes overlapping speech, supports many languages and Chinese dialects, and accepts custom hotwords.",
    "details_ua": "Тепер модель може за потреби розрізняти мовців. Вона також розпізнає одночасне мовлення, підтримує багато мов і китайських діалектів та власні ключові слова.",
+   "frontier": false,
    "kind": "voice",
    "lab": "Qwen",
+   "lab_key": "alibaba",
    "name": "Qwen-Audio-4-ASR-Streaming",
    "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-30-qwen-audio-4-asr-streaming",
    "use_en": "Voice input, live subtitles, meetings and customer service calls",
@@ -493,11 +501,15 @@
   "qwen-audio-4-live": {
    "about_en": "Alibaba's next-generation speech-to-speech model service with native full-duplex interaction and agentic task execution.",
    "about_ua": "Голосовий сервіс Alibaba нового покоління з нативним повним дуплексом та агентним виконанням завдань.",
+   "arena": null,
+   "country": "CN",
    "date": "2026-12-30",
    "details_en": "It tells hesitation from intentional interruptions and allows changing or canceling tasks mid-run. The lab also claims lower latency and more natural, expressive speech.",
    "details_ua": "Відрізняє вагання від навмисного перебивання й дає змінювати чи скасовувати завдання під час виконання. Розробник також заявляє про меншу затримку та природніше мовлення.",
+   "frontier": false,
    "kind": "voice",
    "lab": "Qwen",
+   "lab_key": "alibaba",
    "name": "Qwen-Audio-4-Live",
    "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-30-qwen-audio-4-live",
    "use_en": "Voice assistants, workplace agents, customer service, car cockpits",
@@ -506,11 +518,15 @@
   "qwen-audio-4-tts": {
    "about_en": "A speech synthesis model from Qwen that generates natural-sounding speech in multiple languages.",
    "about_ua": "Модель синтезу мовлення від Qwen, що створює природне звучання кількома мовами.",
+   "arena": null,
+   "country": "CN",
    "date": "2026-12-30",
    "details_en": "Qwen says it covers more languages, Chinese dialects and accents. Users can pick voice cloning modes, set target duration and emphasize words.",
    "details_ua": "За словами Qwen, вона охоплює більше мов, китайських діалектів та акцентів. Можна вибирати режим клонування голосу, тривалість і наголошені слова.",
+   "frontier": false,
    "kind": "voice",
    "lab": "Qwen",
+   "lab_key": "alibaba",
    "name": "Qwen-Audio-4-TTS",
    "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-30-qwen-audio-4-tts",
    "use_en": "Content creation, audiobooks, podcasts and dubbing for film and TV",
@@ -535,6 +551,71 @@
   }
  },
  "issues": [
+  {
+   "issue": "2026-12-30T20:00:00+01:00",
+   "news": [
+    {
+     "en": "Alibaba introduced Qwen-Audio-4-Live, a full-duplex speech-to-speech model service. It pairs a foreground speech model with a background reasoning model, so users can keep talking while tasks run.",
+     "ua": "Alibaba представила Qwen-Audio-4-Live, повнодуплексний сервіс для голосового спілкування. Мовна модель веде розмову, а фонова модель міркування виконує складні завдання, поки користувач говорить далі.",
+     "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-30-qwen-audio-4-live"
+    },
+    {
+     "en": "Qwen released Qwen-Image-3.5 for image generation and editing. It takes up to 10 reference images per request and, Qwen says, keeps pixel-level consistency across more than 100 editing rounds.",
+     "ua": "Qwen випустила Qwen-Image-3.5 для генерації та редагування зображень. Модель приймає до 10 референсів за запит і, за даними Qwen, зберігає піксельну узгодженість понад 100 раундів правок.",
+     "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-30-qwen-image-3-5"
+    },
+    {
+     "en": "Moonshot introduced Kimi k1.5, a multimodal model that reasons over text and images. The lab says it performs on par with the leading reasoning models in math, code and vision tests.",
+     "ua": "Moonshot представила Kimi k1.5, мультимодальну модель, що міркує над текстом і зображеннями. За словами лабораторії, у тестах з математики, коду та зору вона на рівні лідерів.",
+     "url": "https://www.kimi.com/en/blog/kimi-k1-5"
+    },
+    {
+     "en": "Alibaba's Qwen has introduced Qwen-Audio-4-TTS, a multilingual speech synthesis model. It lets users control timbre and speaking style independently and combine them.",
+     "ua": "Qwen від Alibaba представила Qwen-Audio-4-TTS, багатомовну модель синтезу мовлення. Вона дає змогу окремо керувати тембром і манерою мовлення та поєднувати їх.",
+     "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-30-qwen-audio-4-tts"
+    },
+    {
+     "en": "Qwen has released Qwen-Audio-4-ASR, a speech recognition model. It transcribes multilingual and noisy recordings with speaker labels and timestamps.",
+     "ua": "Qwen представила Qwen-Audio-4-ASR, модель розпізнавання мовлення. Вона транскрибує багатомовні та зашумлені записи, позначаючи мовців і час.",
+     "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-30-qwen-audio-4-asr"
+    },
+    {
+     "en": "Moonshot released Kimi K2-Instruct-0905 with open weights. The company reports stronger agentic coding, and the context window grows from 128k to 256k tokens.",
+     "ua": "Moonshot випустила Kimi K2-Instruct-0905 з відкритими вагами. Компанія заявляє про сильніше агентне програмування, а контекст зріс зі 128k до 256k токенів.",
+     "url": "https://www.kimi.com/en/blog/kimi-k2-instruct-0905"
+    },
+    {
+     "en": "Moonshot is gradually rolling out Kimi-Researcher, an autonomous search and reasoning agent trained with end-to-end RL. The lab reports 26.9% Pass@1 on Humanity's Last Exam, which it calls state of the art.",
+     "ua": "Moonshot поступово відкриває доступ до Kimi-Researcher, автономного агента для пошуку й міркувань, навченого наскрізним RL. Лабораторія заявляє про рекордні 26.9% Pass@1 на Humanity's Last Exam.",
+     "url": "https://www.kimi.com/en/blog/kimi-researcher"
+    },
+    {
+     "en": "Qwen's Qwen-Audio-4-ASR-Streaming now has optional real-time speaker diarization. When enabled, the speech recognition model labels each speaker as it transcribes.",
+     "ua": "Модель розпізнавання мовлення Qwen-Audio-4-ASR-Streaming від Qwen отримала опційне розділення мовців у реальному часі: під час транскрибування вона позначає, хто говорить.",
+     "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-30-qwen-audio-4-asr-streaming"
+    },
+    {
+     "en": "Moonshot released Kimi-Dev-72B, an open-source coding model for software engineering. The company says its 60.4% on SWE-bench Verified is a new best among open-source models.",
+     "ua": "Moonshot випустила Kimi-Dev-72B, відкриту модель для програмної інженерії. За даними компанії, 60.4% на SWE-bench Verified є новим рекордом серед відкритих моделей.",
+     "url": "https://www.kimi.com/en/blog/kimi-dev"
+    },
+    {
+     "en": "Moonshot has released Kimi-Audio, an open-source model for audio understanding, generation and conversation. It was pre-trained on over 13M hours of audio, plus text data.",
+     "ua": "Moonshot випустила Kimi-Audio, відкриту модель для розуміння й генерації аудіо та голосових розмов. Її попередньо навчили на понад 13 млн годин аудіо, а також на текстах.",
+     "url": "https://www.kimi.com/en/blog/kimi-audio"
+    }
+   ],
+   "posts": {
+    "en": {
+     "id": 20,
+     "sent_at": "2026-12-30T20:01:18+01:00"
+    },
+    "ua": {
+     "id": 18,
+     "sent_at": "2026-12-30T20:01:19+01:00"
+    }
+   }
+  },
   {
    "issue": "2026-12-30T08:00:00+01:00",
    "news": [
@@ -936,5 +1017,5 @@
    }
   }
  ],
- "updated": "2026-12-30T19:18:39+01:00"
+ "updated": "2026-12-30T20:00:20+01:00"
 }
