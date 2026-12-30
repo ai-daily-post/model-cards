@@ -304,8 +304,8 @@
    "issue": "2026-12-29T20:00:00+01:00",
    "news": [
     {
-     "en": "ChatGPT and Codex can now create sound effects, ambience, dialogue and instrumental music for 3D worlds. GPT-6.3 Astra writes prompts for a new audio model, listens to the clips and refines them.",
-     "ua": "ChatGPT і Codex тепер створюють звукові ефекти, фонові шуми, діалоги та інструментальну музику для 3D-світів. GPT-6.3 Astra пише промпти для нової аудіомоделі, слухає записи й уточнює запити.",
+     "en": "OpenAI showed how ChatGPT and Codex add sound to 3D worlds: effects, ambience, dialogue and music. The feature came out last week. GPT-6.3 Astra writes prompts for an audio model, listens to the clips and refines them.",
+     "ua": "OpenAI показала, як ChatGPT і Codex озвучують 3D-світи: ефекти, фонові шуми, діалоги, музика. Функція вийшла минулого тижня. GPT-6.3 Astra пише промпти для аудіомоделі, слухає записи й уточнює запити.",
      "url": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better"
     },
     {
@@ -671,5 +671,5 @@
    }
   }
  ],
- "updated": "2026-12-29T20:04:58+01:00"
+ "updated": "2026-12-30T06:51:34+01:00"
 }
