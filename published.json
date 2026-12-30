@@ -298,7 +298,21 @@
   ]
  },
  "arena_source": "Agent Arena, lmarena-ai/leaderboard-dataset, CC BY 4.0",
- "bot_cards": {},
+ "bot_cards": {
+  "qwen-image-3-5": {
+   "about_en": "A unified image generation and editing model, with much faster inference and better visual consistency than its predecessor, Qwen says.",
+   "about_ua": "Єдина модель генерації та редагування зображень; за даними Qwen, значно швидша за попередницю й візуально узгодженіша.",
+   "date": "2026-12-30",
+   "details_en": "Edits can be guided by region selection, masks or brush notes. RGBA output gives transparent backgrounds directly. Deployment scope is listed as China Elastic Zone.",
+   "details_ua": "Правки можна задавати виділенням області, масками чи позначками пензлем. RGBA-вивід одразу дає прозорий фон. Область розгортання: China Elastic Zone.",
+   "kind": "image",
+   "lab": "Qwen",
+   "name": "Qwen-Image-3.5",
+   "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-30-qwen-image-3-5",
+   "use_en": "Product images, logos, icons, sprite sheets and iterative editing",
+   "use_ua": "Фото товарів, логотипи, іконки, спрайт-листи та покрокове редагування"
+  }
+ },
  "issues": [
   {
    "issue": "2026-12-30T08:00:00+01:00",
@@ -701,5 +715,5 @@
    }
   }
  ],
- "updated": "2026-12-30T08:03:35+01:00"
+ "updated": "2026-12-30T09:06:02+01:00"
 }
