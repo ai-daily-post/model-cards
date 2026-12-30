@@ -464,6 +464,58 @@
    "use_ua": "Дослідження та нескладні завдання з текстом, математикою й кодом",
    "weights": "open"
   },
+  "qwen-audio-4-asr": {
+   "about_en": "An audio language model for speech recognition and telling speakers apart.",
+   "about_ua": "Мовна аудіомодель для розпізнавання мовлення та розділення мовців.",
+   "date": "2026-12-30",
+   "details_en": "It keeps speaker labels consistent across turns and handles overlapping speech. Users can set custom hotwords and pass previous transcripts as context.",
+   "details_ua": "Зберігає сталі позначки мовців між репліками й розпізнає одночасне мовлення. Можна задати власні ключові слова та додати попередні транскрипти як контекст.",
+   "kind": "voice",
+   "lab": "Qwen",
+   "name": "Qwen-Audio-4-ASR",
+   "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-30-qwen-audio-4-asr",
+   "use_en": "Transcribing recordings with speaker labels and timestamps",
+   "use_ua": "Транскрибування записів із позначками мовців і часу"
+  },
+  "qwen-audio-4-asr-streaming": {
+   "about_en": "A streaming speech recognition model that returns incremental text as audio arrives.",
+   "about_ua": "Потокова модель розпізнавання мовлення, що поступово видає текст, поки надходить аудіо.",
+   "date": "2026-12-30",
+   "details_en": "It can now identify speakers on demand. It also recognizes overlapping speech, supports many languages and Chinese dialects, and accepts custom hotwords.",
+   "details_ua": "Тепер модель може за потреби розрізняти мовців. Вона також розпізнає одночасне мовлення, підтримує багато мов і китайських діалектів та власні ключові слова.",
+   "kind": "voice",
+   "lab": "Qwen",
+   "name": "Qwen-Audio-4-ASR-Streaming",
+   "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-30-qwen-audio-4-asr-streaming",
+   "use_en": "Voice input, live subtitles, meetings and customer service calls",
+   "use_ua": "Голосове введення, живі субтитри, зустрічі та дзвінки клієнтської підтримки"
+  },
+  "qwen-audio-4-live": {
+   "about_en": "Alibaba's next-generation speech-to-speech model service with native full-duplex interaction and agentic task execution.",
+   "about_ua": "Голосовий сервіс Alibaba нового покоління з нативним повним дуплексом та агентним виконанням завдань.",
+   "date": "2026-12-30",
+   "details_en": "It tells hesitation from intentional interruptions and allows changing or canceling tasks mid-run. The lab also claims lower latency and more natural, expressive speech.",
+   "details_ua": "Відрізняє вагання від навмисного перебивання й дає змінювати чи скасовувати завдання під час виконання. Розробник також заявляє про меншу затримку та природніше мовлення.",
+   "kind": "voice",
+   "lab": "Qwen",
+   "name": "Qwen-Audio-4-Live",
+   "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-30-qwen-audio-4-live",
+   "use_en": "Voice assistants, workplace agents, customer service, car cockpits",
+   "use_ua": "Голосові помічники, робочі агенти, підтримка клієнтів, авто"
+  },
+  "qwen-audio-4-tts": {
+   "about_en": "A speech synthesis model from Qwen that generates natural-sounding speech in multiple languages.",
+   "about_ua": "Модель синтезу мовлення від Qwen, що створює природне звучання кількома мовами.",
+   "date": "2026-12-30",
+   "details_en": "Qwen says it covers more languages, Chinese dialects and accents. Users can pick voice cloning modes, set target duration and emphasize words.",
+   "details_ua": "За словами Qwen, вона охоплює більше мов, китайських діалектів та акцентів. Можна вибирати режим клонування голосу, тривалість і наголошені слова.",
+   "kind": "voice",
+   "lab": "Qwen",
+   "name": "Qwen-Audio-4-TTS",
+   "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-30-qwen-audio-4-tts",
+   "use_en": "Content creation, audiobooks, podcasts and dubbing for film and TV",
+   "use_ua": "Створення контенту, аудіокниги, подкасти, дубляж фільмів і серіалів"
+  },
   "qwen-image-3-5": {
    "about_en": "A unified image generation and editing model, with much faster inference and better visual consistency than its predecessor, Qwen says.",
    "about_ua": "Єдина модель генерації та редагування зображень; за даними Qwen, значно швидша за попередницю й візуально узгодженіша.",
@@ -884,5 +936,5 @@
    }
   }
  ],
- "updated": "2026-12-30T12:13:48+01:00"
+ "updated": "2026-12-30T19:18:39+01:00"
 }
