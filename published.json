@@ -301,6 +301,36 @@
  "bot_cards": {},
  "issues": [
   {
+   "issue": "2026-12-30T08:00:00+01:00",
+   "news": [
+    {
+     "en": "An anonymous author, reportedly using AI, posted a claimed Lean proof of a major part of the Langlands program. An MIT mathematician's checks have found nothing to reject so far but are not finished.",
+     "ua": "Анонім, який, як повідомляється, використовував ШІ, виклав мовою Lean ймовірне доведення значної частини програми Ленглендса. Математик з MIT поки не знайшов підстав його відхилити, але перевірка триває.",
+     "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program"
+    },
+    {
+     "en": "vLLM added a Cloud TPU backend to vLLM-Omni: image and video models FLUX, Qwen-Image, Wan and LTX-2 now run on TPU v7x without model code changes, scaling to 8 devices on one host.",
+     "ua": "vLLM додала у vLLM-Omni бекенд для Cloud TPU: моделі зображень і відео FLUX, Qwen-Image, Wan та LTX-2 тепер працюють на TPU v7x без змін коду моделей, до 8 пристроїв на одному хості.",
+     "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu"
+    },
+    {
+     "en": "Meta AI chief Alexandr Wang apologized for profanity after The New York Times reported a leaked private talk. In it, he said AI could make humans obsolete; he says his remarks were taken out of context.",
+     "ua": "Керівник ШІ-напряму Meta Александр Ван вибачився за лайку після публікації The New York Times про витік запису закритого виступу. Там він казав, що ШІ може зробити людей непотрібними. Ван каже, що це вирвано з контексту.",
+     "url": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete"
+    }
+   ],
+   "posts": {
+    "en": {
+     "id": 19,
+     "sent_at": "2026-12-30T08:00:51+01:00"
+    },
+    "ua": {
+     "id": 17,
+     "sent_at": "2026-12-30T08:00:51+01:00"
+    }
+   }
+  },
+  {
    "issue": "2026-12-29T20:00:00+01:00",
    "news": [
     {
@@ -671,5 +701,5 @@
    }
   }
  ],
- "updated": "2026-12-30T06:51:34+01:00"
+ "updated": "2026-12-30T08:03:35+01:00"
 }
