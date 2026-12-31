@@ -552,11 +552,15 @@
   "qwen3-7-text-embedding": {
    "about_en": "A multilingual text embedding model based on Qwen3.7, which the lab says significantly improves on text-embedding-v4.",
    "about_ua": "Багатомовна модель векторизації тексту на базі Qwen3.7, яка, за словами лабораторії, значно краща за text-embedding-v4.",
+   "arena": null,
+   "country": "CN",
    "date": "2026-12-31",
    "details_en": "Vector dimensions can be set from 256 to 2560. Qwen reports 20% better performance in MTEB multilingual, Chinese-English and code retrieval tasks.",
    "details_ua": "Розмірність векторів можна налаштувати від 256 до 2560. Qwen заявляє про кращі на 20% результати в багатомовному, китайсько-англійському пошуку та пошуку коду MTEB.",
+   "frontier": false,
    "kind": "other",
    "lab": "Qwen",
+   "lab_key": "alibaba",
    "name": "qwen3.7-text-embedding",
    "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-31-qwen3-7-text-embedding",
    "use_en": "Text retrieval, clustering and classification",
@@ -578,8 +582,8 @@
      "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-30-qwen-image-3-5"
     },
     {
-     "en": "Moonshot introduced Kimi k1.5, a multimodal model that reasons over text and images. The lab says it performs on par with the leading reasoning models in math, code and vision tests.",
-     "ua": "Moonshot представила Kimi k1.5, мультимодальну модель, що міркує над текстом і зображеннями. За словами лабораторії, у тестах з математики, коду та зору вона на рівні лідерів.",
+     "en": "Kimi k1.5 is not a new Moonshot model: it came out on January 20, 2025. It reasons over text and images. The lab said back then that it was on par with the leading reasoning models.",
+     "ua": "Kimi k1.5 від Moonshot не новинка: вона вийшла 20 січня 2025 року. Модель міркує над текстом і зображеннями. Лабораторія тоді казала, що вона на рівні провідних моделей міркування.",
      "url": "https://www.kimi.com/en/blog/kimi-k1-5"
     },
     {
@@ -593,13 +597,13 @@
      "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-30-qwen-audio-4-asr"
     },
     {
-     "en": "Moonshot released Kimi K2-Instruct-0905 with open weights. The company reports stronger agentic coding, and the context window grows from 128k to 256k tokens.",
-     "ua": "Moonshot випустила Kimi K2-Instruct-0905 з відкритими вагами. Компанія заявляє про сильніше агентне програмування, а контекст зріс зі 128k до 256k токенів.",
+     "en": "Kimi K2-Instruct-0905 is not a new Moonshot model: its open weights came out on September 5, 2025. That update raised the context from 128k to 256k tokens and, the company said, improved agentic coding.",
+     "ua": "Kimi K2-Instruct-0905 від Moonshot не новинка: її відкриті ваги вийшли 5 вересня 2025 року. Те оновлення збільшило контекст зі 128k до 256k токенів і, за словами компанії, поліпшило агентне програмування.",
      "url": "https://www.kimi.com/en/blog/kimi-k2-instruct-0905"
     },
     {
-     "en": "Moonshot is gradually rolling out Kimi-Researcher, an autonomous search and reasoning agent trained with end-to-end RL. The lab reports 26.9% Pass@1 on Humanity's Last Exam, which it calls state of the art.",
-     "ua": "Moonshot поступово відкриває доступ до Kimi-Researcher, автономного агента для пошуку й міркувань, навченого наскрізним RL. Лабораторія заявляє про рекордні 26.9% Pass@1 на Humanity's Last Exam.",
+     "en": "Kimi-Researcher, Moonshot's autonomous search agent, is not new: it was announced on June 20, 2025. The lab reported 26.9% Pass@1 on Humanity's Last Exam and called it the best result at that time.",
+     "ua": "Kimi-Researcher, автономний агент Moonshot для пошуку, не новинка: його представили 20 червня 2025 року. Лабораторія заявляла про 26.9% Pass@1 на Humanity's Last Exam і називала це найкращим на той час результатом.",
      "url": "https://www.kimi.com/en/blog/kimi-researcher"
     },
     {
@@ -608,13 +612,13 @@
      "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-30-qwen-audio-4-asr-streaming"
     },
     {
-     "en": "Moonshot released Kimi-Dev-72B, an open-source coding model for software engineering. The company says its 60.4% on SWE-bench Verified is a new best among open-source models.",
-     "ua": "Moonshot випустила Kimi-Dev-72B, відкриту модель для програмної інженерії. За даними компанії, 60.4% на SWE-bench Verified є новим рекордом серед відкритих моделей.",
+     "en": "Kimi-Dev-72B, Moonshot's open model for software engineering, is not new: it came out on June 17, 2025. The company said its 60.4% on SWE-bench Verified was a record among open models at that time.",
+     "ua": "Kimi-Dev-72B, відкрита модель Moonshot для програмної інженерії, не новинка: вона вийшла 17 червня 2025 року. За даними компанії, 60.4% на SWE-bench Verified були тоді рекордом серед відкритих моделей.",
      "url": "https://www.kimi.com/en/blog/kimi-dev"
     },
     {
-     "en": "Moonshot has released Kimi-Audio, an open-source model for audio understanding, generation and conversation. It was pre-trained on over 13M hours of audio, plus text data.",
-     "ua": "Moonshot випустила Kimi-Audio, відкриту модель для розуміння й генерації аудіо та голосових розмов. Її попередньо навчили на понад 13 млн годин аудіо, а також на текстах.",
+     "en": "Kimi-Audio, Moonshot's open model for understanding and generating audio, is not new: it came out on April 26, 2025. It was pre-trained on over 13M hours of audio, plus text data.",
+     "ua": "Kimi-Audio, відкрита модель Moonshot для розуміння й генерації аудіо, не новинка: вона вийшла 26 квітня 2025 року. Її попередньо навчили на понад 13 млн годин аудіо, а також на текстах.",
      "url": "https://www.kimi.com/en/blog/kimi-audio"
     }
    ],
@@ -1030,5 +1034,5 @@
    }
   }
  ],
- "updated": "2026-12-31T05:09:12+01:00"
+ "updated": "2026-12-31T06:48:51+01:00"
 }
