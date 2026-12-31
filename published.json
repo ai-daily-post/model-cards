@@ -749,72 +749,7 @@
      "sent_at": "2026-12-25T12:36:55+01:00"
     }
    }
-  },
-  {
-   "issue": "2026-12-24T20:00:00+01:00",
-   "news": [
-    {
-     "en": "Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 at their predecessors' prices: $4/$20 and $2/$10 per 1M tokens. It says both are much smarter; some high-risk requests are redirected to earlier models.",
-     "ua": "Anthropic випустила Claude Opus 5.6 і Claude Sonnet 5.6 за цінами попередників: $4/$20 і $2/$10 за 1 млн токенів. За словами компанії, обидві значно розумніші, а частину ризикованих запитів перенаправляють на попередні моделі.",
-     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-    },
-    {
-     "en": "OpenAI unveiled GPT-Ada, the first model offered through OpenAI Voyager, a new partner program starting with a small group. The lab says it can design complex chips and build large software.",
-     "ua": "OpenAI представила GPT-Ada, першу модель у новій партнерській програмі OpenAI Voyager, що стартує з невеликим колом учасників. За даними лабораторії, вона проєктує складні чипи й створює велике ПЗ.",
-     "url": "https://openai.com/index/voyager"
-    },
-    {
-     "en": "Z.ai opened the weights of GLM-5.4, its 754B-parameter model launched in November. vLLM supports it from day 0, with setups for NVIDIA, AMD, Huawei and Alibaba chips.",
-     "ua": "Z.ai відкрила ваги GLM-5.4, моделі на 754 млрд параметрів, що вийшла в листопаді. vLLM підтримує її з першого дня, є налаштування для чипів NVIDIA, AMD, Huawei та Alibaba.",
-     "url": "https://vllm.ai/blog/2026-12-23-glm54-day0"
-    },
-    {
-     "en": "Anthropic piloted a 14-day wait before using a new frontier model for capabilities research, while allowing safety work. Preliminary data: 0.3% of its use went to the paused work, vs about 12% for the previous model.",
-     "ua": "Anthropic випробувала 14-денну паузу: нову модель можна було залучати до роботи над безпекою, але не до нарощування можливостей ШІ. За попередніми даними, такі задачі зайняли 0.3% її використання проти близько 12% у попередниці.",
-     "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
-    },
-    {
-     "en": "OpenAI introduced GPT‑6.2 Cyber for select Daybreak Red customers, calling it its strongest model for finding and patching exploits. The company reports 82.7% arbitrary code execution on ExploitBench Plus.",
-     "ua": "OpenAI представила GPT‑6.2 Cyber для окремих клієнтів Daybreak Red і називає її своєю найсильнішою моделлю для пошуку й виправлення експлойтів. За даними компанії, на ExploitBench Plus вона виконала довільний код у 82.7% випадків.",
-     "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
-    },
-    {
-     "en": "Anthropic published v2 of Claude's constitution, adding a section on autonomous work with other AI agents. The company says the updates don't imply significant changes to Claude's everyday behavior.",
-     "ua": "Anthropic опублікувала v2 конституції Claude з новим розділом про автономну роботу з іншими ШІ-агентами. За словами компанії, оновлення не означають суттєвих змін у повсякденній поведінці Claude.",
-     "url": "https://www.anthropic.com/news/updating-claudes-constitution"
-    },
-    {
-     "en": "Claude 3D Builds is out in beta on Pro, Max and Ultra: describe an object, get a 3D model to print or build. The company says it reflects better spatial awareness in Claude Opus 5.6 and Claude Sonnet 5.6.",
-     "ua": "Claude 3D Builds вийшов у беті на тарифах Pro, Max і Ultra: опишіть предмет і отримайте 3D-модель для друку чи складання. За даними компанії, це відбиває кращу просторову уяву Claude Opus 5.6 і Claude Sonnet 5.6.",
-     "url": "https://claude.com/resources/articles/claude-3d-builds"
-    },
-    {
-     "en": "A new guide to Claude Opus 5.6 advises giving it whole tasks and a way to check its work. Claude says it reads drawings and screenshots more reliably than its predecessor, but checks more, so many tasks take longer.",
-     "ua": "Гайд щодо Claude Opus 5.6 радить доручати їй завдання цілком і давати спосіб перевірки. За даними Claude, вона надійніше за попередницю читає креслення й скриншоти, але більше себе перевіряє, тож часто працює довше.",
-     "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6"
-    },
-    {
-     "en": "Moonshot released Kimi K3.2 Flash, its first Flash model, with a 1M context window. API access is coming at $0.30 input and $1.20 output per million tokens, and the weights will be opened in the coming weeks.",
-     "ua": "Moonshot випустила Kimi K3.2 Flash, свою першу Flash-модель з контекстним вікном 1 млн. API скоро запрацює за ціною $0.30 за вхід і $1.20 за вихід на мільйон токенів, а ваги відкриють найближчими тижнями.",
-     "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
-    },
-    {
-     "en": "Meta released Muse Glimmer 1.5, a 30B multimodal model for agentic work and coding, supported by vLLM from day 0. Its NVFP4 version fits on one RTX 5090 and decodes 413.5 tokens/s for a single user.",
-     "ua": "Meta випустила Muse Glimmer 1.5: мультимодальну модель на 30 млрд для агентних завдань і коду, яку vLLM підтримує з першого дня. Версія NVFP4 вміщується на одній RTX 5090 і видає 413.5 токена/с для одного користувача.",
-     "url": "https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5"
-    }
-   ],
-   "posts": {
-    "en": {
-     "id": 5,
-     "sent_at": "2026-12-24T20:02:24+01:00"
-    },
-    "ua": {
-     "id": 4,
-     "sent_at": "2026-12-24T20:02:24+01:00"
-    }
-   }
   }
  ],
- "updated": "2026-12-31T08:02:25+01:00"
+ "updated": "2026-12-31T20:08:07+01:00"
 }
