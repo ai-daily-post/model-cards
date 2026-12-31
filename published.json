@@ -548,6 +548,19 @@
    "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-30-qwen-image-3-5",
    "use_en": "Product images, logos, icons, sprite sheets and iterative editing",
    "use_ua": "Фото товарів, логотипи, іконки, спрайт-листи та покрокове редагування"
+  },
+  "qwen3-7-text-embedding": {
+   "about_en": "A multilingual text embedding model based on Qwen3.7, which the lab says significantly improves on text-embedding-v4.",
+   "about_ua": "Багатомовна модель векторизації тексту на базі Qwen3.7, яка, за словами лабораторії, значно краща за text-embedding-v4.",
+   "date": "2026-12-31",
+   "details_en": "Vector dimensions can be set from 256 to 2560. Qwen reports 20% better performance in MTEB multilingual, Chinese-English and code retrieval tasks.",
+   "details_ua": "Розмірність векторів можна налаштувати від 256 до 2560. Qwen заявляє про кращі на 20% результати в багатомовному, китайсько-англійському пошуку та пошуку коду MTEB.",
+   "kind": "other",
+   "lab": "Qwen",
+   "name": "qwen3.7-text-embedding",
+   "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-31-qwen3-7-text-embedding",
+   "use_en": "Text retrieval, clustering and classification",
+   "use_ua": "Пошук, кластеризація та класифікація текстів"
   }
  },
  "issues": [
@@ -1017,5 +1030,5 @@
    }
   }
  ],
- "updated": "2026-12-30T20:00:20+01:00"
+ "updated": "2026-12-31T05:09:12+01:00"
 }
