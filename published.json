@@ -298,8 +298,50 @@
   ]
  },
  "arena_source": "Agent Arena, lmarena-ai/leaderboard-dataset, CC BY 4.0",
- "bot_cards": {},
+ "bot_cards": {
+  "grok-5": {
+   "about_en": "SpaceXSI's new frontier model, a looped transformer with 1.8T parameters, compared with 2.1T in Grok 4.7.",
+   "about_ua": "Нова передова модель SpaceXSI: зациклений трансформер на 1,8 трлн параметрів, тоді як Grok 4.7 має 2,1 трлн.",
+   "arena": null,
+   "context": "1M",
+   "country": "US",
+   "date": "2026-12-31",
+   "details_en": "The lab says it beats all public models on SpaceX and Tesla engineering tests, but its table shows it behind Claude Opus 5.6 on HLE-Diamond. Apply for beta access.",
+   "details_ua": "За даними лабораторії, на інженерних тестах SpaceX і Tesla вона перша серед публічних моделей, але на HLE-Diamond поступається Claude Opus 5.6. Доступ до бети за заявкою.",
+   "frontier": false,
+   "kind": "general",
+   "lab": "SpaceXSI",
+   "lab_key": "spacexsi",
+   "name": "Grok 5",
+   "price_in": "2",
+   "price_out": "6",
+   "price_src": "official",
+   "url": "https://spacexsi.com/news/grok-5",
+   "use_en": "Coding, engineering, science and knowledge work",
+   "use_ua": "Програмування, інженерія, наука та інтелектуальна робота"
+  }
+ },
  "issues": [
+  {
+   "issue": "2026-12-31T22:00:02+01:00",
+   "news": [
+    {
+     "en": "SpaceXSI launched Grok 5 in beta, a new frontier model for coding, engineering and knowledge work. API pricing is 50% off during the beta.",
+     "ua": "SpaceXSI запустила бета-версію Grok 5, нової передової моделі для програмування, інженерії та інтелектуальної роботи. Під час бети API коштує на 50% дешевше.",
+     "url": "https://spacexsi.com/news/grok-5"
+    }
+   ],
+   "posts": {
+    "en": {
+     "id": 22,
+     "sent_at": "2026-12-31T22:01:35+01:00"
+    },
+    "ua": {
+     "id": 20,
+     "sent_at": "2026-12-31T22:01:35+01:00"
+    }
+   }
+  },
   {
    "issue": "2026-12-31T08:00:00+01:00",
    "news": [
@@ -751,5 +793,5 @@
    }
   }
  ],
- "updated": "2026-12-31T20:08:07+01:00"
+ "updated": "2026-12-31T22:02:14+01:00"
 }
