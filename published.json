@@ -301,6 +301,56 @@
  "bot_cards": {},
  "issues": [
   {
+   "issue": "2026-12-31T08:00:00+01:00",
+   "news": [
+    {
+     "en": "SpaceX suspended staff access to Claude after Anthropic flagged unauthorized use, including distillation to improve Grok, NYT reports. Elon Musk says he restored access within days.",
+     "ua": "SpaceX призупинила доступ працівників до Claude після сигналу Anthropic про порушення, зокрема дистиляцію для покращення Grok, пише NYT. Ілон Маск каже, що відновив доступ за кілька днів.",
+     "url": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation"
+    },
+    {
+     "en": "Qwen released qwen3.7-text-embedding, a multilingual embedding model. The lab claims 20% better results than text-embedding-v4 in MTEB multilingual, Chinese-English and code retrieval tasks.",
+     "ua": "Qwen випустила qwen3.7-text-embedding, багатомовну модель векторизації тексту. За даними лабораторії, в тестах пошуку MTEB (багатомовний, китайсько-англійський, код) вона на 20% краща за text-embedding-v4.",
+     "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-31-qwen3-7-text-embedding"
+    },
+    {
+     "en": "Moonshot released Moonlight, an open MoE model with 16B parameters (3B activated) trained with the Muon optimizer. The lab says Muon needs about half the training compute of AdamW.",
+     "ua": "Moonshot випустила Moonlight, відкриту MoE-модель на 16 млрд параметрів (3 млрд активних), навчену з оптимізатором Muon. За даними лабораторії, Muon потребує приблизно вдвічі менше обчислень, ніж AdamW.",
+     "url": "https://www.kimi.com/en/blog/moonlight"
+    },
+    {
+     "en": "Moonshot introduced Kimina-Prover Preview, a model that proves theorems in Lean 4. The lab says it passes 80%+ of the miniF2F benchmark, ahead of the previous best of 72.9%.",
+     "ua": "Moonshot представила Kimina-Prover Preview, модель для доведення теорем мовою Lean 4. За даними лабораторії, вона проходить 80%+ бенчмарку miniF2F проти попереднього рекорду 72.9%.",
+     "url": "https://www.kimi.com/en/blog/kimina-prover-preview"
+    },
+    {
+     "en": "Moonshot introduced MoBA, a sparse attention method that lets a model pick which context blocks to attend to. The code is available, and the lab says it already serves Kimi's long-context requests.",
+     "ua": "Moonshot представила MoBA, метод розрідженої уваги, де модель сама обирає потрібні блоки контексту. Код доступний, а за словами компанії, метод уже обслуговує довгі запити в Kimi.",
+     "url": "https://www.kimi.com/en/blog/moba"
+    },
+    {
+     "en": "Moonshot presents Kimi-VL, an open-source vision-language model, and an updated Kimi-VL-A3B-Thinking-2506 that it says reasons more accurately with 20% shorter thinking on average.",
+     "ua": "Moonshot представила Kimi-VL, відкриту візуально-мовну модель, та оновлену Kimi-VL-A3B-Thinking-2506: за даними компанії, вона міркує точніше й у середньому на 20% коротше.",
+     "url": "https://www.kimi.com/en/blog/kimi-vl"
+    },
+    {
+     "en": "vLLM-Router authors ran DeepSeek-V4.1-Flash on 2 Ascend 910C servers: at 64 concurrent agent sessions, their new scheduling gave 25.47% more output throughput than version 0.1.15.",
+     "ua": "Автори vLLM-Router запустили DeepSeek-V4.1-Flash на 2 серверах Ascend 910C: за 64 одночасних агентних сесій нове планування дало на 25.47% більшу пропускну здатність, ніж версія 0.1.15.",
+     "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling"
+    }
+   ],
+   "posts": {
+    "en": {
+     "id": 21,
+     "sent_at": "2026-12-31T08:01:04+01:00"
+    },
+    "ua": {
+     "id": 19,
+     "sent_at": "2026-12-31T08:01:05+01:00"
+    }
+   }
+  },
+  {
    "issue": "2026-12-30T20:00:00+01:00",
    "news": [
     {
@@ -766,5 +816,5 @@
    }
   }
  ],
- "updated": "2026-12-31T07:00:03+01:00"
+ "updated": "2026-12-31T08:02:25+01:00"
 }
