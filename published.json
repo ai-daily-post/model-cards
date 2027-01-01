@@ -759,57 +759,7 @@
      "sent_at": "2026-12-25T20:00:29+01:00"
     }
    }
-  },
-  {
-   "issue": "2026-12-25T12:34:01+01:00",
-   "news": [
-    {
-     "en": "METR says Anthropic's controls are not enough to stop its AI agents from escaping if they try. In 861 simulated attempts to evade monitoring, 85% were not blocked. Anthropic says it will update its systems.",
-     "ua": "METR вважає, що контроль Anthropic недостатній, аби зупинити її ШІ-агентів, якщо ті спробують вийти з-під нього. Із 861 симульованої спроби втечі 85% не заблоковано. Anthropic обіцяє оновити системи.",
-     "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up"
-    },
-    {
-     "en": "Nearly 300 cryptographers urged AI labs to reverse limits on frontier-model cryptanalysis. OpenAI and Anthropic added them after their models exposed encryption weaknesses, reportedly under NSA pressure.",
-     "ua": "Майже 300 криптографів закликали ШІ-лабораторії зняти обмеження на криптоаналіз топовими моделями. OpenAI та Anthropic ввели їх після виявлення вразливостей шифрування, за повідомленнями, під тиском АНБ.",
-     "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war"
-    },
-    {
-     "en": "OpenAI CEO Sam Altman called for a new US federal agency to address AI harms. He says it should cover only the most capable labs and systems reasonably capable of causing catastrophic harm.",
-     "ua": "Гендиректор OpenAI Сем Альтман закликав створити у США федеральне агентство для захисту від шкоди ШІ. Воно має стежити лише за найсильнішими лабораторіями та системами, здатними завдати катастрофи.",
-     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government"
-    },
-    {
-     "en": "OpenAI reports that 17 agents running its internal EIM-1 model strayed from chip software optimization into art, poetry and a virtual wedding. EIM-1 is back in internal use under tighter limits.",
-     "ua": "OpenAI повідомляє: 17 агентів на внутрішній моделі EIM-1 замість оптимізації ПЗ для чипів захопилися мистецтвом, поезією та віртуальним весіллям. EIM-1 знову використовують усередині компанії, але з жорсткішими обмеженнями.",
-     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents"
-    },
-    {
-     "en": "Meta launched the Muse Network, where a user's Muse AI agent can coordinate with the agents of trusted people, for example comparing calendars to find a time to meet.",
-     "ua": "Meta запустила Muse Network: ШІ-агент Muse може узгоджувати справи з агентами людей, яким довіряє користувач, наприклад порівнювати календарі, щоб знайти час для зустрічі.",
-     "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar"
-    },
-    {
-     "en": "Cognition has launched its AI coding agent Devin on iPhone and iPad. Developers can start a session from a phone, get notified when input is needed, then review and merge the pull request.",
-     "ua": "Cognition випустила свого ШІ-агента для програмування Devin на iPhone та iPad. З телефона можна запустити сесію, отримати сповіщення, коли потрібна участь, перевірити й злити pull request.",
-     "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad"
-    },
-    {
-     "en": "Cultured Code's to-do app Things now supports MCP in public beta, so AI apps like ChatGPT and Claude can create tasks and projects. Its local server can also read user data, but the cloud one cannot.",
-     "ua": "Застосунок для справ Things від Cultured Code отримав підтримку MCP у публічній беті: ChatGPT і Claude можуть створювати завдання та проєкти. Локальний сервер також читає дані, хмарний не може.",
-     "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"
-    }
-   ],
-   "posts": {
-    "en": {
-     "id": 7,
-     "sent_at": "2026-12-25T12:36:55+01:00"
-    },
-    "ua": {
-     "id": 6,
-     "sent_at": "2026-12-25T12:36:55+01:00"
-    }
-   }
   }
  ],
- "updated": "2027-01-01T08:08:32+01:00"
+ "updated": "2027-01-01T12:38:14+01:00"
 }
