@@ -719,47 +719,7 @@
      "sent_at": "2026-12-26T08:02:42+01:00"
     }
    }
-  },
-  {
-   "issue": "2026-12-25T20:00:00+01:00",
-   "news": [
-    {
-     "en": "OpenAI showed how GPT-Ada helps artists create fully editable animations with code and professional 3D tools. Select companies and research organizations get earlier access through OpenAI Voyager.",
-     "ua": "OpenAI показала, як GPT-Ada допомагає митцям створювати повністю редаговані анімації за допомогою коду та професійних 3D-інструментів. Окремі компанії й дослідницькі організації отримують ранній доступ через OpenAI Voyager.",
-     "url": "https://openai.com/index/animating-worlds"
-    },
-    {
-     "en": "Mistral launched Mistral Discovery, a science research team. The lab says Mistral 5 Flash and Mistral 5 Nano lead open-weight models on frontier physics and math benchmarks.",
-     "ua": "Mistral створила Mistral Discovery, команду для наукових досліджень. За даними лабораторії, Mistral 5 Flash і Mistral 5 Nano лідирують серед відкритих моделей у складних тестах з фізики та математики.",
-     "url": "https://mistral.ai/news/mistral-discovery"
-    },
-    {
-     "en": "OpenAI updated ChatGPT for Financial Services with company screeners, better search and new data. It says GPT-6.3 Astra scored 50.9% on its internal banking test vs 46.8% for Claude Fable 5.2, at about 70% lower cost per task.",
-     "ua": "OpenAI оновила ChatGPT for Financial Services: скринери, кращий пошук і нові дані. У внутрішньому банківському тесті компанії GPT-6.3 Astra набрала 50.9% проти 46.8% у Claude Fable 5.2, а задача коштувала на ≈70% менше.",
-     "url": "https://openai.com/index/chatgpt-financial-services-updates"
-    },
-    {
-     "en": "Google Research built an AI agent system with Gemini 4 Argon that turns raw NMR spectra into molecular structures. Google says it solved 19 of 20 test problems, nearly double a single agent's result.",
-     "ua": "Google Research створила з Gemini 4 Argon систему ШІ-агентів, яка визначає структуру молекул за сирими ЯМР-спектрами. За даними Google, вона розв'язала 19 із 20 задач, майже вдвічі більше за одного агента.",
-     "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures"
-    },
-    {
-     "en": "vLLM's experimental kernels made Amazon Ergo decode 7–10% faster per user on B200 GPUs in a coding-agent benchmark. The method skips zeros without pruning or fine-tuning the model.",
-     "ua": "Експериментальні ядра vLLM пришвидшили декодування Amazon Ergo на 7–10% для кожного користувача на GPU B200 у тесті з агентами-кодерами. Метод пропускає нулі без прунінгу чи донавчання моделі.",
-     "url": "https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity"
-    }
-   ],
-   "posts": {
-    "en": {
-     "id": 9,
-     "sent_at": "2026-12-25T20:00:29+01:00"
-    },
-    "ua": {
-     "id": 7,
-     "sent_at": "2026-12-25T20:00:29+01:00"
-    }
-   }
   }
  ],
- "updated": "2027-01-01T12:38:14+01:00"
+ "updated": "2027-01-01T20:04:15+01:00"
 }
