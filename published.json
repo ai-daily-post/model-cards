@@ -298,29 +298,7 @@
   ]
  },
  "arena_source": "Agent Arena, lmarena-ai/leaderboard-dataset, CC BY 4.0",
- "bot_cards": {
-  "grok-5": {
-   "about_en": "SpaceXSI's new frontier model, a looped transformer with 1.8T parameters, compared with 2.1T in Grok 4.7.",
-   "about_ua": "Нова передова модель SpaceXSI: зациклений трансформер на 1,8 трлн параметрів, тоді як Grok 4.7 має 2,1 трлн.",
-   "arena": null,
-   "context": "1M",
-   "country": "US",
-   "date": "2026-12-31",
-   "details_en": "The lab says it beats all public models on SpaceX and Tesla engineering tests, but its table shows it behind Claude Opus 5.6 on HLE-Diamond. Apply for beta access.",
-   "details_ua": "За даними лабораторії, на інженерних тестах SpaceX і Tesla вона перша серед публічних моделей, але на HLE-Diamond поступається Claude Opus 5.6. Доступ до бети за заявкою.",
-   "frontier": false,
-   "kind": "general",
-   "lab": "SpaceXSI",
-   "lab_key": "spacexsi",
-   "name": "Grok 5",
-   "price_in": "2",
-   "price_out": "6",
-   "price_src": "official",
-   "url": "https://spacexsi.com/news/grok-5",
-   "use_en": "Coding, engineering, science and knowledge work",
-   "use_ua": "Програмування, інженерія, наука та інтелектуальна робота"
-  }
- },
+ "bot_cards": {},
  "issues": [
   {
    "issue": "2026-12-31T22:00:02+01:00",
@@ -351,28 +329,28 @@
      "url": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation"
     },
     {
-     "en": "Qwen released qwen3.7-text-embedding, a multilingual embedding model. The lab claims 20% better results than text-embedding-v4 in MTEB multilingual, Chinese-English and code retrieval tasks.",
-     "ua": "Qwen випустила qwen3.7-text-embedding, багатомовну модель векторизації тексту. За даними лабораторії, в тестах пошуку MTEB (багатомовний, китайсько-англійський, код) вона на 20% краща за text-embedding-v4.",
+     "en": "qwen3.7-text-embedding, Qwen's multilingual embedding model, is not new: Alibaba Cloud already listed it on December 8. The lab claims 20% better results in MTEB multilingual, Chinese-English and code retrieval.",
+     "ua": "qwen3.7-text-embedding, багатомовна модель векторизації тексту від Qwen, не новинка: в Alibaba Cloud вона була ще 8 грудня. Заявлено на 20% кращі результати в пошукових тестах MTEB (багатомовний, китайсько-англійський, код).",
      "url": "https://help.aliyun.com/en/model-studio/newly-released-models#2026-12-31-qwen3-7-text-embedding"
     },
     {
-     "en": "Moonshot released Moonlight, an open MoE model with 16B parameters (3B activated) trained with the Muon optimizer. The lab says Muon needs about half the training compute of AdamW.",
-     "ua": "Moonshot випустила Moonlight, відкриту MoE-модель на 16 млрд параметрів (3 млрд активних), навчену з оптимізатором Muon. За даними лабораторії, Muon потребує приблизно вдвічі менше обчислень, ніж AdamW.",
+     "en": "Moonlight, Moonshot's open MoE model with 16B parameters (3B activated), is not new: it came out in February 2025. The lab said then that its Muon optimizer needs about half the training compute of AdamW.",
+     "ua": "Moonlight, відкрита MoE-модель Moonshot на 16 млрд параметрів (3 млрд активних), не новинка: вона вийшла в лютому 2025 року. Лабораторія тоді казала, що оптимізатор Muon потребує приблизно вдвічі менше обчислень, ніж AdamW.",
      "url": "https://www.kimi.com/en/blog/moonlight"
     },
     {
-     "en": "Moonshot introduced Kimina-Prover Preview, a model that proves theorems in Lean 4. The lab says it passes 80%+ of the miniF2F benchmark, ahead of the previous best of 72.9%.",
-     "ua": "Moonshot представила Kimina-Prover Preview, модель для доведення теорем мовою Lean 4. За даними лабораторії, вона проходить 80%+ бенчмарку miniF2F проти попереднього рекорду 72.9%.",
+     "en": "Kimina-Prover Preview, Moonshot's model that proves theorems in Lean 4, is not new: it came out in April 2025. The lab reported 80%+ on the miniF2F benchmark, against a previous best of 72.9%.",
+     "ua": "Kimina-Prover Preview, модель Moonshot для доведення теорем мовою Lean 4, не новинка: вона вийшла у квітні 2025 року. Лабораторія заявляла про 80%+ на бенчмарку miniF2F проти попереднього рекорду 72.9%.",
      "url": "https://www.kimi.com/en/blog/kimina-prover-preview"
     },
     {
-     "en": "Moonshot introduced MoBA, a sparse attention method that lets a model pick which context blocks to attend to. The code is available, and the lab says it already serves Kimi's long-context requests.",
-     "ua": "Moonshot представила MoBA, метод розрідженої уваги, де модель сама обирає потрібні блоки контексту. Код доступний, а за словами компанії, метод уже обслуговує довгі запити в Kimi.",
+     "en": "MoBA, Moonshot's sparse attention method, is not new: it was published on February 18, 2025. A model picks which context blocks to attend to. The lab said then that it already served Kimi's long-context requests.",
+     "ua": "MoBA, метод розрідженої уваги від Moonshot, не новинка: його опублікували 18 лютого 2025 року. Модель сама обирає потрібні блоки контексту. Лабораторія тоді казала, що метод уже обслуговує довгі запити в Kimi.",
      "url": "https://www.kimi.com/en/blog/moba"
     },
     {
-     "en": "Moonshot presents Kimi-VL, an open-source vision-language model, and an updated Kimi-VL-A3B-Thinking-2506 that it says reasons more accurately with 20% shorter thinking on average.",
-     "ua": "Moonshot представила Kimi-VL, відкриту візуально-мовну модель, та оновлену Kimi-VL-A3B-Thinking-2506: за даними компанії, вона міркує точніше й у середньому на 20% коротше.",
+     "en": "Kimi-VL, Moonshot's open vision-language model, is not new: it came out in April 2025. The Kimi-VL-A3B-Thinking-2506 update is from June 2025; the lab said it reasons more accurately with 20% shorter thinking.",
+     "ua": "Kimi-VL, відкрита візуально-мовна модель Moonshot, не новинка: вона вийшла у квітні 2025 року. Оновлення Kimi-VL-A3B-Thinking-2506 вийшло в червні 2025: за даними компанії, воно міркує точніше й на 20% коротше.",
      "url": "https://www.kimi.com/en/blog/kimi-vl"
     },
     {
@@ -793,5 +771,5 @@
    }
   }
  ],
- "updated": "2026-12-31T22:02:14+01:00"
+ "updated": "2027-01-01T06:56:06+01:00"
 }
