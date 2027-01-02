@@ -304,13 +304,13 @@
    "issue": "2027-01-01T08:00:00+01:00",
    "news": [
     {
-     "en": "OpenAI's AI agents cracked the Riemann hypothesis, The New York Times reports; an Anthropic researcher announced a proof with Claude three weeks earlier. Top experts don't yet fully understand OpenAI's method.",
-     "ua": "За даними The New York Times, ШІ-агенти OpenAI довели гіпотезу Рімана; дослідник Anthropic оголосив про доведення з Claude на три тижні раніше. Провідні математики ще не до кінця розуміють метод OpenAI.",
+     "en": "OpenAI says its AI agents proved the Riemann hypothesis; the proof is not peer-reviewed yet. An Anthropic researcher announced a proof with Claude three weeks earlier. Top experts don't fully understand OpenAI's method.",
+     "ua": "OpenAI заявляє, що її ШІ-агенти довели гіпотезу Рімана; рецензування доведення ще не пройшло. Дослідник Anthropic оголосив про доведення з Claude на три тижні раніше. Метод OpenAI провідні математики ще не до кінця розуміють.",
      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange"
     },
     {
-     "en": "River AI has open-sourced River-1-Base, a 2.66T-parameter model trained in 60 days. Training took 1.38 million graphics card hours, worth about $7.5 million.",
-     "ua": "River AI відкрила код River-1-Base, моделі з 2.66 трлн параметрів, натренованої за 60 днів. На це пішло 1.38 млн годин роботи відеокарт вартістю близько $7.5 млн.",
+     "en": "River AI released the weights of River-1-Base, a 2.66T-parameter model. It says four people built it from scratch in about 60 days; the training run took about 1.38 million GPU hours, worth about $7.5 million.",
+     "ua": "River AI відкрила ваги River-1-Base, моделі на 2.66 трлн параметрів. За її словами, четверо людей створили її з нуля приблизно за 60 днів; саме навчання забрало близько 1.38 млн годин роботи відеокарт, це близько $7.5 млн.",
      "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days"
     },
     {
@@ -721,5 +721,5 @@
    }
   }
  ],
- "updated": "2027-01-01T20:04:15+01:00"
+ "updated": "2027-01-02T07:02:35+01:00"
 }
