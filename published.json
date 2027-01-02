@@ -669,57 +669,7 @@
      "sent_at": "2026-12-26T20:00:49+01:00"
     }
    }
-  },
-  {
-   "issue": "2026-12-26T08:00:00+01:00",
-   "news": [
-    {
-     "en": "OpenAI now requires an approved safety case for every research job involving AI inference. The company reports at least 41 pauses in model output during its main training runs from September to November.",
-     "ua": "OpenAI тепер вимагає затвердженого обґрунтування безпеки для кожного дослідження з інференсом ШІ. За її даними, з вересня до листопада під час основних навчань роботу моделей зупиняли щонайменше 41 раз.",
-     "url": "https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects"
-    },
-    {
-     "en": "ChatGPT, Gemini and Claude took 86% of the growth in web visits to AI tools in the year to October, OneLittleWeb found. Claude rose fastest in the top 10, up 508% to 7.09B visits.",
-     "ua": "На ChatGPT, Gemini та Claude припало 86% приросту вебвізитів до ШІ-інструментів за рік до жовтня, підрахувала OneLittleWeb. Claude ріс найшвидше в топ-10: на 508%, до 7.09 млрд.",
-     "url": "https://siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds"
-    },
-    {
-     "en": "MiniMax is teaming up with 4 Chinese chip design software firms. It says MiniMax M4 helped design an AI accelerator. The design was tested on two kinds of FPGA boards but has not been manufactured yet.",
-     "ua": "MiniMax співпрацюватиме з 4 китайськими розробниками ПЗ для проєктування чипів. Каже, що MiniMax M4 допомогла спроєктувати ШІ-прискорювач. Його перевірили на двох типах плат FPGA, але ще не виготовили.",
-     "url": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design"
-    },
-    {
-     "en": "Google is testing new ad formats in AI Overviews and AI Mode, including product carousels and offers inside answers, the Wall Street Journal reports. A pilot of a \"Sponsored\" section in AI answers is reportedly planned next.",
-     "ua": "Google тестує нові формати реклами в AI Overviews та AI Mode, зокрема каруселі товарів і пропозиції у відповідях, пише Wall Street Journal. За даними видання, далі буде пілот розділу «Sponsored» у відповідях ШІ.",
-     "url": "https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results"
-    },
-    {
-     "en": "A Texas Senate bill, SB 594, would classify AI as a product, not a person, barring it from marriage, property and board seats. Harm caused by AI would be attributed to the people who develop, deploy or use it.",
-     "ua": "У Техасі подали законопроєкт SB 594, за яким ШІ є продуктом, а не особою, без права на шлюб, майно й місце в раді директорів. За шкоду від ШІ відповідатимуть люди, які його розробляють, впроваджують чи використовують.",
-     "url": "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage"
-    },
-    {
-     "en": "Fortytwo launched Laser Blue, a model that coordinates several DeepSeek V4.1 Flash instances. The startup claims it beats frontier models at machine learning research.",
-     "ua": "Fortytwo запустила Laser Blue, модель, що координує кілька копій DeepSeek V4.1 Flash. Стартап стверджує, що вона випереджає передові моделі в дослідженнях машинного навчання.",
-     "url": "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research"
-    },
-    {
-     "en": "Pangram has released Pangram 4.2, an updated AI-text detector. The company says missed detections on hard creative-writing sets fell from 48% to 0.3%, and false positives dropped too.",
-     "ua": "Pangram випустила Pangram 4.2, оновлений детектор ШІ-текстів. За даними компанії, частка пропусків на складних наборах художніх текстів впала з 48% до 0,3%, а хибних спрацювань теж поменшало.",
-     "url": "https://siliconangle.com/2026/12/24/ai-generated-text-detector-pangram-releases-improved-system-to-catch-newest-frontier-models"
-    }
-   ],
-   "posts": {
-    "en": {
-     "id": 10,
-     "sent_at": "2026-12-26T08:02:42+01:00"
-    },
-    "ua": {
-     "id": 8,
-     "sent_at": "2026-12-26T08:02:42+01:00"
-    }
-   }
   }
  ],
- "updated": "2027-01-02T07:02:35+01:00"
+ "updated": "2027-01-02T08:04:20+01:00"
 }
